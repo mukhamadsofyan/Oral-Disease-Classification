@@ -1,0 +1,14 @@
+{
+  "class_names": [
+    "calculus",
+    "caries",
+    "gingivitis",
+    "hypodontia",
+    "mouth_ulcer",
+    "tooth_discoloration"
+  ],
+  "img_size": [
+    224,
+    224
+  ]
+}

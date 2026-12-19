@@ -1,0 +1,4 @@
+,accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,roc_auc_ovr_macro,kappa,mcc,log_loss
+MobileNetV2,0.9292,0.8661,0.9078,0.8661,0.8828,0.9266,0.9792,0.9053,0.906,0.3428
+EfficientNetB0,0.9319,0.8831,0.9087,0.8831,0.8943,0.9298,0.9925,0.9092,0.9096,0.2945
+Ensemble,0.9455,0.8943,0.9202,0.8943,0.9057,0.9434,0.9911,0.9274,0.9278,0.3028

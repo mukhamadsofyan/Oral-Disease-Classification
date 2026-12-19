@@ -1,0 +1,10 @@
+Ketentuan,Nilai proyek,Status
+Jumlah kelas >= 3,6,LULUS
+Total gambar (asli + augmentasi) >= 5.000,"5,004",LULUS (>= 5.000)
+Gambar asli (bersih),"2,442",-
+Gambar augmentasi,"2,562",-
+Rasio asli : augmentasi (total),1 : 1.05,LULUS
+Rasio terbesar per kelas (terhadap train asli),1 : 3.92,LULUS
+Augmentasi hanya di data latih,ya,LULUS
+Jumlah model deep learning berbeda >= 2,2,LULUS
+Duplikat dibersihkan sebelum split,ya,LULUS

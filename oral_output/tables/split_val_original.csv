@@ -1,0 +1,367 @@
+path,class_raw,source_folder,label,w,h,md5,dhash,dup_group
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\202.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,276,183,adcce19c0d45c04b8661748074659cdc,1523377926355562648,3980
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1602).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,10bb11cc8e86bdc8be3507ff7e11229b,17467335334356403360,2203
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\102.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,397,27806a5e5de18aeeadcd36955ab1d10e,6499302469178961404,1301
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(192).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,528,74f3c6e6310115cbd635ad7a94ed3607,17972825788383676004,2555
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1341).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,f14fb8132fbee3d095520b4eafdad5a9,8769618916557222000,1913
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(467).jpg,Calculus,Calculus\Calculus,calculus,612,408,ed9db40133c81b1c4020a4f9582fa41f,6399840259402123579,705
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1184).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,5db7f15da32c2470b564cad778d67d7a,17576698293436136392,1738
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1357).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,719f35e0150d16f7b1b3e3f662b398a4,8102366476929949970,1930
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(785).JPG,hypodontia,hypodontia\hypodontia,hypodontia,396,201,08bb4cd7ffcf519dc1657bca3b24a14c,3704572713998536334,5325
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\39.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,318,159,b16e39c3c6255ba230928fceff152fdc,16059430100811001372,4062
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1944).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,458,7ed0fb393ed0c10bd121a014a7aba63f,8137107186973986025,2582
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1087).JPG,hypodontia,hypodontia\hypodontia,hypodontia,266,134,8fcd3d3e22c08e013fdde9da6a8b140a,13288557864738152912,4410
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(791).JPG,hypodontia,hypodontia\hypodontia,hypodontia,339,201,78e87560fa630f7817881ba4ad1c5910,521068822574990214,5332
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\116.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,150,175,09688fc8d8d5e64d4dc451f80f25e57a,9908772375360179599,3884
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1771).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,be41612951283f9b8d4f691336a78c92,14326667106369053876,2390
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1665).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,407,c514deb0de7348d4ed51479cf4d6d1bd,17365590823952905392,2272
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1188).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,c50a68646e57016b48211b33371d2437,8137143500689432689,1742
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1139).JPG,hypodontia,hypodontia\hypodontia,hypodontia,287,62,239decb06cfcff3362cee016c6057de7,8714716847222146975,4468
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\165.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,239,211,716fc3859defe6f87db568756dd383b3,14455883049685683009,3938
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2033).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,5cf8857b4d0cd0f241af994846a6695b,7417098349138679961,2682
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2128).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,7734a03ef436cac3634fe161601c4dbd,3347108875159499873,2787
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1241).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,8beeb39a30d1135ce098e891545d4b94,12879091732340271866,4582
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(723).JPG,hypodontia,hypodontia\hypodontia,hypodontia,135,72,c8b5176409492d67151e198c5959ef2a,2266350426781130041,5257
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(798).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,611,612,27a6d797a85993aff631153aa2d72a62,17935810735110157505,3640
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\97.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,eed58100f2cb18a3bdb6a709559d23c6,14395835806203067452,1512
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\149.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,315,160,32ad15d58a4af284f66a998a1d571d83,16760162001553492136,4185
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1805).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,f79799bde2a88b1a132502d689d2925e,16630910192658472096,2428
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\161.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,380,133,87bd7c35d9cd940fe071a4ece74f0a85,16258417423515322215,3934
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1030).jpg,Calculus,Calculus\Calculus,calculus,612,408,198b775358f881c289423a59ecad428f,8704601218034983345,36
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(712).JPG,hypodontia,hypodontia\hypodontia,hypodontia,224,95,63b3de405b5d79b503540d8f6d6ddd5b,1257513191986971395,5245
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(908).JPG,hypodontia,hypodontia\hypodontia,hypodontia,349,258,21c2bf49b07b1a7e9df85f33a63ce390,18057865954031809232,5462
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(937).JPG,hypodontia,hypodontia\hypodontia,hypodontia,175,116,2166782263ef3067c2be2757fc4824a9,16466064131193086112,5494
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(577).JPG,hypodontia,hypodontia\hypodontia,hypodontia,272,90,2a76e2886f1a135af80170e484529e94,11186093597854019003,5094
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1578).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,611,612,0978e4cfb6d08ad978d81ffb36737571,16204098591855272184,2175
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1048).JPG,hypodontia,hypodontia\hypodontia,hypodontia,468,278,b02e1710d1e75c08fafb878e957f6221,8023683607923288488,4367
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1012).JPG,hypodontia,hypodontia\hypodontia,hypodontia,180,58,ab2c802193890fe6e33e035dce9fd9b4,13305999969464935138,4328
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(361).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,f02ea2103dafdb33f99964b015574604,4655805272121709708,3156
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\146.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,403,8afc5b18fd60a6d2547647608de7302f,2468344721094476195,1349
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(810).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,428,237,ecf066aaa17475b8d66aeddfc7b6ed67,16191760148870563442,3655
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1100).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,712fa932a05a6500ea271d42502fff26,7699980994036421073,4426
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1356).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,c813f9d5115e24e6b34a14f98f4a831b,8242133710681526628,1929
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(197).jpg,Calculus,Calculus\Calculus,calculus,612,151,04012cfcade6aa561cab8a8f7a46403f,16558837299241864311,405
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1830).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,410,5f97414631575e41394d62d2390948e3,9006338272450375905,2456
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(523).jpg,hypodontia,hypodontia\hypodontia,hypodontia,276,182,d4ce0b0ba029c15b738fb158cd4dcdaf,13180145897640990340,5035
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1648).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,11b73fd6818f164be2f22bc554cf687d,17351521576123740336,2253
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1031).jpg,Calculus,Calculus\Calculus,calculus,612,408,f0dc81cc38f24f1ae365cccac7752955,7991296477599111552,37
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(102).jpg,hypodontia,hypodontia\hypodontia,hypodontia,317,159,0553a660e7f188f5827fddd5e37f2aa5,8205823438213470705,4336
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2156).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,472,6be02960c2cea67c26117ebf54c24e9c,3912376401276335172,2818
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(870).JPG,hypodontia,hypodontia\hypodontia,hypodontia,250,97,aa7283a0176c2e5c957a9b0ea3cc00fd,17764478845666171072,5420
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\258.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,612,408,2e6b6c95a4551cc43e561b23e03e7bb8,2381012285747137676,4041
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1954).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,45518c655ae73f0f35baaa82727a61c7,7708184475685118185,2593
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(861).JPG,hypodontia,hypodontia\hypodontia,hypodontia,287,62,8e5624a1081f6ac78d3f2bb5db554ddd,4068128056218017985,5410
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\188.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,242,208,d29f442d87023901c5120dcb1842de78,3562475348650571571,3963
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(256).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,335,5401fae5377bb7800ef44fbca9658668,15045583741605694664,4738
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1141).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,6eac4562f959f16c570794f48ec2e3c0,13674831464616924878,1691
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1990).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,376,982071a4106697959835ed52b1e28c7c,6948149158132892128,2633
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\72.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,275,183,226048fdb5698e031bd0e15e44c53bd8,18065965025761768219,1485
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\10.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,275,183,6c328f8636fca8d0b6d9dd7e0246eea1,16198487568748753392,3866
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(500).JPG,hypodontia,hypodontia\hypodontia,hypodontia,446,166,e0b43f317ecffc5dabb34c0062799b71,9295713072109686980,5010
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(812).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,406,196,93ee1032461e25a354fa581cd123ac78,3496061000243802226,3657
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(815).JPG,hypodontia,hypodontia\hypodontia,hypodontia,306,288,2a140d33df57281e5676c02eff56e363,8169736557318889763,5359
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1207).JPG,hypodontia,hypodontia\hypodontia,hypodontia,319,97,ff0a53fbf19b3ad96a0e2c31ed99428a,10608626315820491571,5023
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1318).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,611,612,2e703396f884068157e3c02870ed4a1e,6193822572938586320,1887
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1718).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,fa9d0de284bc450d7a05580e6f58d540,17872367190491105672,2331
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1517).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,6f371e39275356c891834f7c913b6287,17612567348350251251,2108
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(717).JPG,hypodontia,hypodontia\hypodontia,hypodontia,249,70,bab4105f7a42b298be8ace3c19bffc3e,8348538694475312617,5250
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(996).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,407,6faa38ded7d0a9b99cd03f12711430bd,505268540806316180,3860
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(719).JPG,hypodontia,hypodontia\hypodontia,hypodontia,185,61,3e5a2f0acc692c9c2fab3e3c876c5f40,3008916501217765665,5252
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1683).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,d19765770b50fd81937d580cd93adfe3,8852540418184298136,2292
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\79.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,277,182,7ddb9208ba59a46d90aad0fb08accb54,17791030988951579854,4289
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(112).jpg,hypodontia,hypodontia\hypodontia,hypodontia,247,204,20fdc5e5ff4920c4b18d05c8ede60752,11873050597440778336,4447
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(614).jpg,Calculus,Calculus\Calculus,calculus,612,263,e441abac2540c2c0ba2e8795f2ae1ee5,20290704549666004,869
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1858).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,433,ee20ef737c631b8c8847627b5aba60b6,8716981944692531417,2486
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\9.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,300,168,5ed8738bbb3fe480fbc44eb5f018ca8f,5274598701183855828,4301
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(886).JPG,hypodontia,hypodontia\hypodontia,hypodontia,224,63,45a14fc01da845c6689bb19d85328d49,8711233873575201864,5437
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1336).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,280,184,8ed1541e94ce3e882b8d14388e1fa2a4,6252899011365228993,1907
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(742).JPG,hypodontia,hypodontia\hypodontia,hypodontia,325,84,a693bb76e72296355992752f2c488b6b,1102631877910236308,5278
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(668).jpg,hypodontia,hypodontia\hypodontia,hypodontia,247,204,ba48c708e3fe68af7fa6867201b471c8,11122992532763636217,5195
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1018).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,e5db43d304f6a55342d73b040ff173dc,2345441183135371600,1537
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1558).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,274,184,029513cc83b4048b2dcf8035612395a0,17338894234016848112,2153
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1605).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,370,e43c423d0b9b854fc03af2447b24b256,18192558962593281200,2206
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(463).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,490,8cacc9f147799ae58afacd25e6879fb4,8195543486078017537,3269
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1058).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,611,612,1fc673c74b17617411fae3eec7a8f210,17647579809405522005,1581
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1328).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,321,158,04aa1877b887b77f1b14ae5028c109c3,14394570806049202983,1898
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1251).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,303ca11de736226438ce2ae90f587803,877124561325906242,1813
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\90.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,246,205,c406474a45233ac25912e8f9e5edee29,9417080373180396002,4119
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1102).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,aada03526c0a93716adb73a94845bf35,7418264174148754649,4428
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(687).JPG,hypodontia,hypodontia\hypodontia,hypodontia,299,189,d216d9100865a0d3a01998332fa12bea,16062855885825560606,5216
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1213).jpg,Calculus,Calculus\Calculus,calculus,601,612,8755258c85ae7de62fe16d11d84a2a72,19002021904384,239
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\163.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,275,183,c690875ffcb58f277b13989cddac77fa,12841905594163183294,4201
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1038).JPG,hypodontia,hypodontia\hypodontia,hypodontia,400,170,153760f199cbfcae95c2a8239e864164,12860143466625221090,4356
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1347).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,407,d33780aec2311a61e219aa9f0c160f5c,9041225681550735609,1919
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(538).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,ef98d83850bd555d3bea75ca78cb75c6,7034111530594897136,5051
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(902).JPG,hypodontia,hypodontia\hypodontia,hypodontia,337,160,b3fceb8ea44a8c034ddb0dc6292de5a1,16269142823510209184,5456
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1422).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,404,de0e6c979f2efbfa35689dc5840dacff,1378502184525018645,2003
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1634).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,27adcced8aa23cb7f0877999bae11c0a,17321104724847601312,2238
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1775).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,2023548400d096f93fc41edf6737f2af,17361641412486815984,2394
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1061).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,293,193,e0c17400a38da285541e0620c353e1be,16855532770204861105,1585
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(674).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,407,0b7675753c574cc8d30695fc17303914,14088213336794055040,5202
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\120.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,275,183,8741cc573da1d1c165f94764bb0e002d,1661590009514176030,3889
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(548).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,321,158,13e81d11080097437ae81426a242613e,2833843356776875847,3363
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(360).JPG,hypodontia,hypodontia\hypodontia,hypodontia,271,166,2c2429a2fccb29eb22c10c1434f08505,9441587442384831234,4854
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\113.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,17a4f5141704daffc4866bbbc9b58cf8,17927726296492464553,1313
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\166.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,d79ae6dbe061e424c7ce5a6020d8c063,7085963705179872360,1371
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1841).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,293,193,3b1c90a5f3fa742e727a581e0b541879,8102521924401529993,2468
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\212.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,270,186,e1684a584560192da0563d9bb07eae33,15842425137035259105,3991
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\197.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,263,172,225c38a5c12f6a01b4e0e06dec43debb,13401294820344133880,1405
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(510).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,396,fdd6bace94e06fa64659afa227657e6d,9767605558705242573,3322
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(562).JPG,hypodontia,hypodontia\hypodontia,hypodontia,330,125,1be7df074dda90d4a50f53d0221ce2e1,1395246105570146102,5078
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(907).jpg,Calculus,Calculus\Calculus,calculus,612,455,bbf840759b7b5c348001c01ba334e3b9,17639646036854494928,1194
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\169.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,307,164,f9c469cf3e66c0b0cca9e89399f66e0b,10853312707882163517,3942
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1095).jpg,Calculus,Calculus\Calculus,calculus,612,283,a6ed0455bebd97e0b8cbc94f885d7f0a,12853942740754481618,107
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(768).JPG,hypodontia,hypodontia\hypodontia,hypodontia,345,180,228da19d5003c54817c20d5905d50d7a,220959393255007106,5306
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(555).JPG,hypodontia,hypodontia\hypodontia,hypodontia,164,115,0145d09f73da9e0f5d8c1e4f17780f60,217120392915138865,5070
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1091).jpg,Calculus,Calculus\Calculus,calculus,612,420,7adcff3d9fb1e67ffaa9a16a7a507ef2,8138821244160602353,103
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(563).JPG,hypodontia,hypodontia\hypodontia,hypodontia,268,116,c290395ae820012d5dbad8e34188467a,4453757632694013783,5079
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(605).JPG,hypodontia,hypodontia\hypodontia,hypodontia,203,78,97964ec18b694c3163003a6d32700ede,7838735932233407601,5126
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(627).JPG,hypodontia,hypodontia\hypodontia,hypodontia,288,170,0a3ed8cb2aa987cc6908fd6a0f50b9fe,14177543060837171975,5150
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\9.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,260,194,0c0576eabc9773f9601ac075f0770568,8318703465483035761,1504
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\77.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,391,129,c55b2aa4a5db5cd98a13483b23e8e80a,7541605946221694092,1490
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1249).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,c8b2e8fa4dcaa2958b2f78c517aac92c,16240987335898602524,1810
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1161).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,f5936901ab9b84160cf75243510626fb,12052860056655907150,1713
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\53.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,295,171,3ea0aa0a4d86c0c49b687d39eb84e267,11230670388591444696,4261
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\251.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,612,522,91f2110b1c7c1b2ae9649b51061ad88d,10681690176374737536,4034
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1017).jpg,Calculus,Calculus\Calculus,calculus,612,195,cb9a4e58681c53b6113e592ef9c1ea3b,12731878909463814850,21
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(818).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,433,cf33d8c0e2ab1abf1667879048e39c8f,8933163004918560889,3663
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\197.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,300,168,eec095b87e132dcd89ce9e2c4988dded,8228875478951062377,3973
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\16.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,259,194,562cb279bfb197a7df3c6aab4d6ece09,7487489903842498102,4197
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1159).JPG,hypodontia,hypodontia\hypodontia,hypodontia,325,84,871b43fd53f839288e840d5de371dfca,10704173238270119183,4490
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(901).jpg,Calculus,Calculus\Calculus,calculus,612,408,372bf4b017f1f039c09d54b1583313f7,17483379754452235136,1188
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(617).JPG,hypodontia,hypodontia\hypodontia,hypodontia,415,196,d16c959bd5e0076279212972ceffe4e7,9457911492323644163,5139
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(126).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,92b49b6f543c451a1baca55318b7c8f8,4145996233132587706,1822
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(804).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,338,184,fdbdf030fce0421d6917abe249fd41f0,12696889627545556017,3648
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1008).JPG,hypodontia,hypodontia\hypodontia,hypodontia,275,129,2923180774b2bd1e94e1dff4ae14144b,13725983121276514802,4323
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(649).jpg,Calculus,Calculus\Calculus,calculus,612,408,6439a84b3b911041dfccc0447b102d79,18226614050135519284,907
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(663).jpg,hypodontia,hypodontia\hypodontia,hypodontia,249,203,199bf32814bdc13207f32caefc271846,8201315283910029792,5190
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1361).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,572612af71496c0bb6b42abd5cce2a90,8156359709087003120,1935
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1007).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,407,50f1111d41703a984ada9d4e39a64699,14103860760326738017,1525
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\159.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,275,183,953076d8ab4619b1725b47ddf4df1ac5,17927811629393510784,3931
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1210).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,3532da7ead77a7f3999a53b6df3bd2da,2838115948857336576,4548
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1185).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,90c522a824c2531cf68cea274fe04654,958263318209599944,1739
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(338).JPG,hypodontia,hypodontia\hypodontia,hypodontia,211,78,94d192aef90794968012d8bdb9321d94,14541539273643181153,4829
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1160).jpg,Calculus,Calculus\Calculus,calculus,612,459,3a1d9e05e58ebbd294e620a8750d0225,15679732118159636818,180
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(102).jpg,Calculus,Calculus\Calculus,calculus,612,408,5ce62d5530fc96d37854872686337b58,16154818087515617456,24
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(556).JPG,hypodontia,hypodontia\hypodontia,hypodontia,303,136,275a518bc4786a8da6d08ababfe88e49,10725544121292380499,5071
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1259).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,372,da7d024ffb62174668ce1ba2d54993d8,15055800610683143384,1821
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1313).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,347,410d2da6f903dce7deaeb3803e212538,17365028010368497880,1882
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1141).JPG,hypodontia,hypodontia\hypodontia,hypodontia,283,78,f41795aa34e6b7ada8b752183e8cd462,128568938992849250,4471
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1201).JPG,hypodontia,hypodontia\hypodontia,hypodontia,329,134,7eee67e72a87951f0e89f7a44cc309f3,8537515707695069055,4538
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1036).JPG,hypodontia,hypodontia\hypodontia,hypodontia,215,147,dd3614ed1af780a20bacbf1700d62bdc,7695470553627900129,4354
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(380).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,313,107df105e4954906dcb36ac5ec44f456,16268643158397566984,3177
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1566).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,34132a4a9bb4d2783bc9907310df7a81,17750076947922277296,2162
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\84.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,284,177,9e153a013d6091fb8ab4645b9873fc12,11725315928726042856,4295
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1519).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,372,c130573a612c2dd68718d733c25a22a9,16491312021752574196,2110
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1000).JPG,hypodontia,hypodontia\hypodontia,hypodontia,287,62,ffed3d695a847fe89a620c1666a329d9,13380671340091171426,4315
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\154.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,262,192,bbf4150f31fba5a93950058241f00154,8320807899988434982,3926
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1454).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,574d72bf256196ec49a453a3205ebb2a,17397802219552664817,2038
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1769).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,defc00528719b298a460047f8d97875f,17902983040229344193,2387
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1596).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,280,184,ff1c257c666f4ffe7577db1442044f2c,17352603308992483008,2195
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1298).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,274,184,9d15357c3fb9355c130a81114bf245e3,17334413724931371185,1864
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\110.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,300,168,847a3f7be85a46ec31804dc5ef402233,5297260709564660019,3878
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(401).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,60e79b2f34e29f00b83118dd48fa537e,11062021893381860270,3201
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(623).JPG,hypodontia,hypodontia\hypodontia,hypodontia,342,153,236180b0359933c5e2e12d6a24f33674,8961643417858585246,5146
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(969).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,3e7598b524c96b1a29b7c69ab8c72c1e,17488126125448207760,5529
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1205).jpg,Calculus,Calculus\Calculus,calculus,612,151,8f99e7e402cde26894c30531cb74d676,16558835108842097781,230
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1201).jpg,Calculus,Calculus\Calculus,calculus,612,169,685019fb2bd15140a2e62952f8203659,16422066858536231780,226
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(175).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,200ec7d230eb0360440f07079ce4854f,7158949842777510161,3235
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1127).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,c8ccf1cc7f46b4edcf52c932cad80670,13743641842936787827,1675
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\187.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,87062147503c89e975fe57c9070d19a1,8750836511331676657,1394
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(998).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,322,ab1255ba9ad2d8b1e847dddf776a1cc7,16054471723651712331,3862
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(933).JPG,hypodontia,hypodontia\hypodontia,hypodontia,360,184,8ef9362625cd7e9cc284b068c183ecb3,18372606697383116464,5490
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1908).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,48c0af1501e05a1a903c29496ae79f78,8825069486969250025,2542
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\189.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,123,91,7571d1ee77352d69e9f52aecddb1ecf7,4993602030639624627,1396
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\132.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,278,181,caabf9058bf2310363e60441dc855674,8825046948249519907,3902
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2122).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,113ebe9df96fe59e9274dfddd10151bc,16749398222142798193,2781
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1008).jpg,Calculus,Calculus\Calculus,calculus,612,408,ec4dadb53e0a7a70049ace9aa8fe9768,18044453222455059248,11
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\7.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,259,194,6e8cabb4d8ae39a0c580771da5125b4e,17117492871734977395,4096
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1819).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,242,208,396c2c03277ace9b14ed0b1ea3515729,8420810158945386713,2443
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1225).jpg,Calculus,Calculus\Calculus,calculus,612,408,2861893c02beefe1fced0b82d93b362a,13866847997828133585,252
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(921).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,5751678269a6be2fa848e95fb9fd1049,9907974489035680766,3778
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(164).jpg,Calculus,Calculus\Calculus,calculus,612,255,24544d48994a90fe585fa7c88e0195e9,14767528341147009268,369
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(117).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,335,d7abd2830aed66fdcea43ecb88ed4e11,15045583604101074120,4502
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(461).JPG,hypodontia,hypodontia\hypodontia,hypodontia,175,59,4cc0b24e6410f06666df61344b1d40c5,16421624376050660103,4966
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\47.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,259,194,b0188603e72e620d6462dc7431770cb9,5497840874091498982,1457
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\73.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,176,117,f9a3f627cf421fe7b11db1e5901be3e5,8207998237020451056,4283
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\76.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,276,182,e01ae77f9c158c7daa197ca0ab20ae5a,1815924050230450968,1489
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(495).JPG,hypodontia,hypodontia\hypodontia,hypodontia,340,137,2ed5d038415764c09355e41de160c078,115857547094328838,5003
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(565).JPG,hypodontia,hypodontia\hypodontia,hypodontia,271,94,2571f3a0c6df99d20fed48dd64cde0e9,14335169563114418994,5081
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(914).jpg,Calculus,Calculus\Calculus,calculus,612,408,4a061d06819a5f52fe3b2670533f8eb5,17492607096261817272,1202
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(790).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,410,1539a7912df6e78cb51b9e68fdde3988,3698846111100596529,3632
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(164).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,405,94310ed8598d197a8d04328b1c488c4f,1015314543130052238,2244
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1235).jpg,Calculus,Calculus\Calculus,calculus,612,420,cb4fa6b36d55f4ce3e97c898ffb6c67a,17653236384344102086,439
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\125.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,300,168,c4f890a31fd4f5eebde9b803618bec96,8712611404642712306,4159
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\140.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,289,175,dda37a235886848f564ff25cbd802ea5,7636085379579083120,4176
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1946).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,277,d1ca1a65fd7702d846210c6da727eedc,13579602922221724130,2584
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\130.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,279,180,08680684826b28b3663e19c54ca3450d,16700417847125658828,3900
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1158).JPG,hypodontia,hypodontia\hypodontia,hypodontia,355,114,a303b6c45321f5b189796f721344da18,7052893112257627253,4489
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\12.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,275,183,b83a59c038c602711d879b4b99edcd38,14456026184041301253,3888
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(828).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,50d49684518c76804c53e2241df67ccc,4051305834994329848,5373
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1120).JPG,hypodontia,hypodontia\hypodontia,hypodontia,268,73,bb7b7abd3053414d5835b66eba190391,5894311194391020353,4448
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2069).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,94e02d6da31bfc0103db04312586dcd9,8681800810464282777,2721
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(999).JPG,hypodontia,hypodontia\hypodontia,hypodontia,349,124,f5abaed045ec895e33d6354aa51d4d8f,13599877437750112994,5562
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\201.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,260,103,8bd4485cb82f94767123a34345fd0950,15899013916012110028,1411
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\138.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,261,193,d2545853f575ac2bb9a32b483178799d,10088647905669366913,3908
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\99.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,464,b3ae52f97955065624aa9913d686f834,8355252799437360569,1514
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(677).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,d38828814f3bee23164ffdd32470d327,7027316548735241920,5205
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(934).jpg,Calculus,Calculus\Calculus,calculus,612,406,c3a6fca806069b9d696525bda6e33f1c,16493563822440771824,1224
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\56.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,275,183,b77fadbcb5e5afa365559f2e60b2b745,11256411557807651315,4264
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1056).jpg,Calculus,Calculus\Calculus,calculus,612,398,5a75df9f7ef7cbc793430a93ef553e7f,7091442993762953569,64
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\214.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,121,77,2ab08b0f52007f18d228849d80e50b30,16199666338945354233,1425
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(728).JPG,hypodontia,hypodontia\hypodontia,hypodontia,209,62,a06828cbab906ce799e2b6c3747ab0c4,3416909738851823856,5262
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(811).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,378,270,c5b2c09e588fbe298c52fb8375531a01,17433681482045068873,3656
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(909).jpg,Calculus,Calculus\Calculus,calculus,612,408,4e9ad6af580e0e23b775485321b14137,17348262978128030080,1196
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(473).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,59f827474cf3d27bb772ade95b965852,17569442822877557282,3280
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\42.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,387,130,a6508e9af129699cfe04e327f48b397a,1736164149427644399,4249
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\182.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,612,408,a5645712eb81a8469728c189f2e8531d,7254625766716987129,4222
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(991).JPG,hypodontia,hypodontia\hypodontia,hypodontia,191,68,bc6d77abbae0c8be41b502e26b78ceb5,13595369405851235026,5554
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2009).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,528,ab957f2cd118843c4bd574bd3c80848b,6976247998830142705,2655
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(658).jpg,hypodontia,hypodontia\hypodontia,hypodontia,317,159,2f1e81378d9b14a8623499a0a60aef84,8140521243618927728,5184
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\34.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,270,186,14c7070ec74a4a8af853d846869d7801,5105823882953625616,4057
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1161).jpg,Calculus,Calculus\Calculus,calculus,612,195,81b09bb075ffc4280eab95f4f8635849,11201521869010973491,181
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(567).JPG,hypodontia,hypodontia\hypodontia,hypodontia,243,82,d88033b18d30cac2351cf8d17edab85d,4129117720942269681,5083
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(741).jpg,Calculus,Calculus\Calculus,calculus,612,290,222090b0903670c8453828bfe6236518,16208728506336604385,1010
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(745).jpg,Calculus,Calculus\Calculus,calculus,612,193,959d377fc652688c1e501616e51b0074,3689339449995768341,1014
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(935).JPG,hypodontia,hypodontia\hypodontia,hypodontia,311,158,d530105f28314e890f60e6fd4ef62787,17697306281081303680,5492
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(810).JPG,hypodontia,hypodontia\hypodontia,hypodontia,314,160,f267db967193727605ac1174f82846de,2970468347201401374,5354
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\174.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,276,183,a403644c3d7df6d48d183c75616f7fa9,14322506502749238169,3948
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1206).jpg,Calculus,Calculus\Calculus,calculus,612,234,9a8d140f52ff1483990e430cc9f60087,13843205165417878669,231
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1121).jpg,Calculus,Calculus\Calculus,calculus,612,471,ff23d096b977e8533a5d5a7f50ed383c,7130313002961130745,137
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(17).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,6b02c7dce79481ca0b4b1315a87236dd,14394491501567099655,2310
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(901).JPG,hypodontia,hypodontia\hypodontia,hypodontia,342,153,1d11d5701e0191111b39e6b0098d375b,16411991374188737184,5455
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,274,184,93593c89adf561656995ab8ef1e48456,12803787549847163120,1515
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(260).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,4bd3889978539b28ca05dc74c5b5a66c,4728268521381203072,4743
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\72.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,301,167,22acddc7afbcb33f009ab0a046477b91,3681467748026888561,4282
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2111).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,270,232,c74be9525ef6a47c48f3f85e62b1e99d,8165432724216443377,2769
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1478).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,f64c4ad469aaea4613b98208ab751069,16469433141421411247,2064
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(163).JPG,hypodontia,hypodontia\hypodontia,hypodontia,185,61,bff36675f5a7c0f5f5fdedfb55073142,2407672825273987369,4635
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(744).JPG,hypodontia,hypodontia\hypodontia,hypodontia,203,78,300033ae5432025f78b7803639e9ba1b,8197893468172643529,5280
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(822).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,4911af478775ffdb276b924fb67373ee,4352286059554378600,5367
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1109).jpg,Calculus,Calculus\Calculus,calculus,612,409,d62e5cf0395a2e10447da92b97b32f27,8244925103380377777,123
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(910).JPG,hypodontia,hypodontia\hypodontia,hypodontia,418,194,be6f44365266d9974342687983c3636d,17564907639470536320,5465
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(878).jpg,Calculus,Calculus\Calculus,calculus,612,375,00196df7b5665bc7591fdbc5082920d5,17611432740153342760,1161
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(170).JPG,hypodontia,hypodontia\hypodontia,hypodontia,283,132,628113667c92958910273d837658eb4e,3227570910989169346,4643
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\230.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,343,612,380ae102188975d0f76d8f8167b0c2a2,17359181335159670977,4011
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(153).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,542c8014fe396dc4c3f134958fba7700,17325753421595488625,2122
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(231).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,7c8ffce4438fe5708f274ac1af56bb9f,2377917411020918816,4711
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\177.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,256,192,cdc934441cbc42147bf4725c83ba94ed,2531974225223280103,3951
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(986).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,411,6467bb17d2364b18ec88f6be7a2dbc17,8800222248634127,3849
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1555).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,391,c9e4ce18a43ba75cf63472f3507c35f8,14691770948430647425,2150
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1342).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,d0be1d219b667ae6447954daa93fb87f,3549383998078738730,1914
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(669).jpg,hypodontia,hypodontia\hypodontia,hypodontia,300,168,87c46999bae24e61d985829ade21c323,15922741363684988016,5196
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(865).JPG,hypodontia,hypodontia\hypodontia,hypodontia,283,132,0ccd84156fb08d8d9d2a9ec4cb992992,18325923846116598400,5414
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1099).jpg,Calculus,Calculus\Calculus,calculus,612,408,0a4ada36f5dd4e2952c14e45a620cd4b,7407255561775902873,111
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(192).jpg,Calculus,Calculus\Calculus,calculus,612,398,042873bae1179cdcea0b386d3ed714e8,6356393031315847459,400
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\245.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,612,362,530e0d42f9ec058638cccfe93600c25b,2319520976821338304,4027
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(281).JPG,hypodontia,hypodontia\hypodontia,hypodontia,293,134,b3808d0980936cba1865f30e3ee64732,9572627287328508249,4766
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\207.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,177,121,23f2bcdca27f2a4f73d6d66fc1ef2f74,17940351817052385649,1417
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1408).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,4d2c046a66cc027b436f1ff843fd312f,8174566522139734035,1987
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\208.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,175,117,b737835e787ae5c74254f9721d323a22,2477834430674408082,1418
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(620).JPG,hypodontia,hypodontia\hypodontia,hypodontia,303,173,74d7f87ab607bd7d4cf048c82eaabbd9,8951833815634902397,5143
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1132).JPG,hypodontia,hypodontia\hypodontia,hypodontia,246,86,4abe11b944670c7a1a4ed16dab07eef7,9150181868220150654,4461
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1369).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,232,04eee34768fb36195e6cc3f2bc3f0c5b,2839183993049376486,1943
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\134.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,b8f2bb2abb63f19f59b61016a89c1400,10275691073420192892,1336
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1075).jpg,hypodontia,hypodontia\hypodontia,hypodontia,317,159,acc6ea4b650958288c0b05b08679f977,8752870072909687264,4397
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2023).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,490,2e68054ef5a6da7bc4430a54c4314346,8124720896620150009,2671
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1136).JPG,hypodontia,hypodontia\hypodontia,hypodontia,185,61,175efb2f214bf597120677612d4f6373,2407708009646117161,4465
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\130.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,265,190,55993734bbd7001f715c4254e4bd87eb,1817579957261659440,4165
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(796).JPG,hypodontia,hypodontia\hypodontia,hypodontia,311,158,7b3ed5467969697c1b04b300a3ad179b,10841276241497284083,5337
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\130.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,997fda3635d9628a63da7ccc123c7856,4139779973078425055,1332
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(627).jpg,Calculus,Calculus\Calculus,calculus,612,408,1febdf80b850dc2a0ff161c25642232f,2168818785059926264,883
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(947).jpg,hypodontia,hypodontia\hypodontia,hypodontia,300,168,02aa003bf3c7ef62ab3b001f4ed4bb1d,18212830645189918928,5505
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\105.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,258,195,d4a1d734058c98a1beb73d7490139633,6917551224859949529,3872
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\101.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,364,138,11ab0ddb2ad834198a8dec7a441e5e73,4557426473505078075,4133
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1174).jpg,Calculus,Calculus\Calculus,calculus,612,408,356d67de35f2cc96a5d431b95843d83f,13954076713736368179,195
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1839).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,644,417,737703ca6f187c733cee32f5478ff497,8138273790720788601,2465
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1598).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,433,38d88c3afd39bf491340a4d2b2379e95,17327873260084170216,2197
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(657).jpg,Calculus,Calculus\Calculus,calculus,612,360,5a8d2f59488beb9df2f2972dc459b3aa,16785167362320151218,916
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(476).JPG,hypodontia,hypodontia\hypodontia,hypodontia,270,215,39e9501f813667650591ce9101dd23bc,4167120520034961212,4982
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\205.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,289,174,4bc770ce34b4ec51ed65d0e244f41270,2172811660996673665,3983
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1031).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,af9d5e7c1b161a483d23cec8169ab7dc,8352186062751951155,1733
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\124.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,3d5f84b658669ed4c716b424d6812ab0,16703804657400240923,1325
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1038).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,274,184,1aeca5645ecb36039bb040f536bd229c,8282950880854275824,1559
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1669).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,3f54b84965854bde85baabe31aa7dc7f,17745898682507784944,2276
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1308).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,856e7834ce2491662869f41da1abba87,8174307037396134008,1876
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\176.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,298,168,3023649459b207e32719354df8fc921f,2208646944515327148,3950
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1194).JPG,hypodontia,hypodontia\hypodontia,hypodontia,271,166,1710929424c30e6e56b10ffcdb10a95c,9297613076690043650,4529
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(238).JPG,hypodontia,hypodontia\hypodontia,hypodontia,360,184,09be2189400a98cfc7e55ad5c180901e,15906288177237409630,4718
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(975).JPG,hypodontia,hypodontia\hypodontia,hypodontia,202,88,532400d4982db8b202306c0e5e67ae0b,13001444420198443442,5536
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1184).jpg,Calculus,Calculus\Calculus,calculus,612,408,0d66b1184c15c41bc71b5557fbf48269,3163935120844744657,206
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\126.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,295,171,946a7bdba7b6e31d060e413a10d3536f,6983339826677346514,4160
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1163).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,6f29b243d13433ebf3cbd47c19f43778,7164785167458935458,1715
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1869).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,2b92e6a62a2cd3bc054416ed77ffe910,8861388559117241577,2498
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\140.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,259,194,0f0dddf35b65b2f75fc350066bef9deb,11497098822917495553,3911
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(305).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,370,7458d541e97e81d1ec2484303b711057,7817252751057663160,3094
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1200).JPG,hypodontia,hypodontia\hypodontia,hypodontia,333,181,29b48b921481cd03ae510b10ed21ae74,7812751779015065214,4537
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\20.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,255,197,595bc55897caf32bb5b0397c632624d9,3562351500194886194,1409
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1148).JPG,hypodontia,hypodontia\hypodontia,hypodontia,250,97,efab50b074d8a3d6dd9ce344ca480e79,2949765547414363,4478
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1093).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,310,776663b0be79abc425a60bfd4edb3af4,17359380885231171704,1620
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\80.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,300,168,99e488a3c8cb8861e742e8d4273bf4bf,9911388497425722367,4291
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\180.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,612,408,1cf8175ad2fd44c2ab2a5d3ccc9b4de5,12895139083958407385,4220
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(766).JPG,hypodontia,hypodontia\hypodontia,hypodontia,288,170,ae99144d23936f986bfc9716525a2db0,2251656249269353692,5304
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\89.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,277,182,8f4f6779d38148eee6bf31c377b6169b,17352564739646025936,4300
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\84.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,300,168,1f1d35a2b1e3cdf31b2360a5df75ab4b,8212552346372166447,1498
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(542).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,41ff5b42ee4df3390a7cfbb1a7d684de,9449516668449753281,5056
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(995).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,98a12f9c89206c96b0185df512a0999f,12894066183550588017,3859
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2330).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,391,8a2782dc99468d8ced32a41124458830,9354148322830967755,3327
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(696).JPG,hypodontia,hypodontia\hypodontia,hypodontia,292,143,44d77488782246100aee415df66746ec,17406455781674221764,5226
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\92.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,288,175,39d8a5c56c6ae9f04223edbae43ab094,12891826833571985594,4304
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1845).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,347,252,470a43a960da00b7091ad7a3a52c655f,7850039003469497577,2472
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\7.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,300,168,0cb23a01b43856dbf4debbf16ea54c7e,1236756515181106,4279
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1254).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,e9bc9a800a80b7dbcae8ed52aaea9453,8177675938997760371,1816
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1029).JPG,hypodontia,hypodontia\hypodontia,hypodontia,305,111,2261a5e073b12b1ffde6f8c684597055,13023394622063891154,4346
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(611).jpg,Calculus,Calculus\Calculus,calculus,612,408,77e64080128f735c0e098f022162cae2,16570054372552634147,866
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1631).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,433,e4cc89471d71997bf516a500fde76794,17470712965910206896,2235
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(922).JPG,hypodontia,hypodontia\hypodontia,hypodontia,333,181,194d15e4ee3a3a41a979ebfbddc738f3,18223881289112452656,5478
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1040).JPG,hypodontia,hypodontia\hypodontia,hypodontia,342,153,7140236690756886a8ddab0166e4e52e,13720894495293813170,4359
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1022).JPG,hypodontia,hypodontia\hypodontia,hypodontia,203,78,c3ff767fb564e2d08ca51d02de18163e,13613370573442896098,4339
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(824).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,70830990cc3254f47d2fbc595b4d27a2,17897853510660469617,3670
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\250.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,612,408,9b9d5c4f49c96ca1d1ef5e26ddd02962,4598051031616518898,4033
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1186).JPG,hypodontia,hypodontia\hypodontia,hypodontia,349,258,907af0e66636cc67ef7c96d4151f98e3,14888739208426402518,4520
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(702).JPG,hypodontia,hypodontia\hypodontia,hypodontia,268,116,b87f43f27056809774e6d46b86ce5e51,1516984982454176835,5234
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(115).JPG,hypodontia,hypodontia\hypodontia,hypodontia,314,160,f0da2ed637c839eb33cb00d7b82c10b7,2175937064266709289,4480
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(123).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,40f62dcf9b8a9eab4c1168cbfc52ae4c,2550492231429841120,4569
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1177).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,454,224,e612734ea8092d225c2036958274b0b4,16204198715727595744,1730
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1253).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,1628676f56695d5dec6b21c6ab05333d,3472329640131638195,1815
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\216.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,183,115,f8b2419f3e0bcc38ee407902b8df3658,3693317409258380508,1427
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(807).jpg,hypodontia,hypodontia\hypodontia,hypodontia,247,204,be81faf8fd41c1fbf3f6bbe0f0bfafbd,6949250748182742436,5350
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1244).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,0c1f546af9df78aa2814658d1bec2efa,10275697256382074080,4585
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1011).JPG,hypodontia,hypodontia\hypodontia,hypodontia,251,67,c0d86ac9365a5cfd33a476be45b43f95,13310874036044194514,4327
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(867).JPG,hypodontia,hypodontia\hypodontia,hypodontia,209,62,8d2de1c5656380d1fc96bae2338cc45b,8205986702688143392,5416
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1693).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,284,a47b181c40f2018b8b627c1479cb4832,17934676000791127232,2303
+d:\Semester 7\ML\Uap\data\Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset\148.jpg,Mouth Ulcer,Mouth Ulcer\Mouth Ulcer\ulcer original dataset\ulcer original dataset,mouth_ulcer,276,183,29c7ac02fba902a906545ab796341c75,14762129549695367090,3919
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(502).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,9b17d51db11e09a154f5f2ba989f2eda,16282898537148841727,5012
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(708).JPG,hypodontia,hypodontia\hypodontia,hypodontia,158,60,2ff70c65b0a93ba11f6d377ce15b2983,3684874426955236492,5240
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(859).JPG,hypodontia,hypodontia\hypodontia,hypodontia,282,87,438af03b8d6c49ba83b403bbba453505,8128038764545085664,5407
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\147.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,408,1cd7f51a74ccab9c85e9030aabc728e1,2169783421308276527,1350
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(298).JPG,hypodontia,hypodontia\hypodontia,hypodontia,246,86,110350dcdfd04b48502e6ae281706cd6,9114153071141942142,4784
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(200).JPG,hypodontia,hypodontia\hypodontia,hypodontia,415,196,c1606679079d4e54feb662fda0ea25f0,4575074279882700606,4677
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\40.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,275,183,756d898e2133af5608e807ff5a1f858f,17357137608562499697,4247
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1289).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,5ad10dd4e29f6317f9255b0186f15091,2004529711891726528,1854
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1138).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,d1ca312cb99a521cc5187eb28ab9d8d6,3732574480203234224,1687
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1118).JPG,hypodontia,hypodontia\hypodontia,hypodontia,330,125,77be04e33a82f4fbb7c470bad5f00846,3730643987931074961,4615
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(434).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,6e3cb44be1606e8ac2290a54d363549e,7161269661605609713,3237
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1004).jpg,Calculus,Calculus\Calculus,calculus,612,325,a6fa5496b3517fdc1904c9d63f94800f,17763950905515217600,7
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1964).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,a5e56473a622d9265ffb2a360f5e61c1,8140786234481207529,2604
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(217).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,a4b0051b9857f6f93130e939c1f887a8,8125040120123584817,2833
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(624).jpg,Calculus,Calculus\Calculus,calculus,612,398,8fc2cd33948a99c2d4288dc4b5a778e0,13948617715570012515,880
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(928).JPG,hypodontia,hypodontia\hypodontia,hypodontia,234,181,5055a7bdef7ffc614d726bb0bb9b6272,16161249963747983000,5484
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(842).JPG,hypodontia,hypodontia\hypodontia,hypodontia,268,73,bb00d414a919bfbe2ddfc2ae8c7d0fd8,8488667139488794849,5389
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(580).JPG,hypodontia,hypodontia\hypodontia,hypodontia,185,61,e4457992425e3fd18aeea7a49fbaa225,8892736015252616299,5098
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1053).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,347,eccb19104b0c515dde329f7679fa6bde,16492431299494068432,1576
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\143.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,612,459,f0f06db95d49525622715121c3634e9f,74120776943089981,1346
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(1122).jpg,Calculus,Calculus\Calculus,calculus,612,408,7ae0b92241d0956df27faab1582149a3,7693223075218768001,138
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1320).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,379,245,daa2514511618b6be5268628c61e02f7,1808081566646724856,1890
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(140).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,454,224,11863573f8fe1fe6420410393526d09c,17940362863842225400,3195
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1637).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,da2c13f9c5f0cde8d1d53ffcb2150ddb,18374390460944147680,2241
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2037).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,efec9dafa8ba9d05178ab0846eeb6148,12750936123599261881,2686
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(237).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,6c45842e54501567528bd3e9af519c0c,2847123148112085760,4717
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(2018).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,408,2d7cc86febe42e388e1b0e469615c6f3,8100253834072580481,2665
+d:\Semester 7\ML\Uap\data\Data caries\Data caries\caries orignal data set\done\75.jpg,Data caries,Data caries\Data caries\caries orignal data set\done,caries,259,194,25a5be132f12724fe209a0ca458f3c83,6958685794801445217,1488
+d:\Semester 7\ML\Uap\data\Calculus\Calculus\(584).jpg,Calculus,Calculus\Calculus,calculus,612,459,f54cbfb4a0004d18cb0ee384f73ef6b4,7234582473411355573,835
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1174).JPG,hypodontia,hypodontia\hypodontia,hypodontia,365,177,a21bec81c61934583c686f0ea44d49d2,13725416320955969278,4507
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\168.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,612,408,b14a9cc8b1ba91cdeae913e57323d1e6,17484737696731530433,4206
+d:\Semester 7\ML\Uap\data\Gingivitis\Gingivitis\(1998).jpg,Gingivitis,Gingivitis\Gingivitis,gingivitis,612,406,523222e61e34f64548b1223aedfa794e,7843248226342822081,2641
+d:\Semester 7\ML\Uap\data\Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset\27.jpg,Tooth Discoloration,Tooth Discoloration\Tooth Discoloration\tooth discoloration original dataset\tooth discoloration original dataset,tooth_discoloration,225,225,a5041799782d8ca0cd0b316d92eff3cb,8713599297471965380,4232
+d:\Semester 7\ML\Uap\data\hypodontia\hypodontia\(1108).jpg,hypodontia,hypodontia\hypodontia,hypodontia,612,408,a9760d2d45f3144898b0975a9d9e10a6,7993271200889194665,4434

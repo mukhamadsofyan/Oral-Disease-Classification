@@ -1,0 +1,47 @@
+# ===== Dataset (besar, jangan di-push; cantumkan tautan Kaggle di README) =====
+data/
+dataset/
+archive*/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# ===== Hasil augmentasi dan cache training (dibuat ulang oleh notebook) =====
+oral_output/augmented_train/
+oral_output/cache/
+oral_output/*.npy
+oral_output/*.npz
+
+# ===== Lingkungan Python =====
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Editor dan sistem operasi =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Rahasia (jaga-jaga) =====
+.env
+kaggle.json
+.streamlit/secrets.toml
+
+# ===== Berkas model besar tambahan =====
+# Model utama (MobileNetV2_best.pt ~9 MB, EfficientNetB0_best.pt ~16 MB) BOLEH di-push.
+# Checkpoint lain yang besar (di atas 50 MB) jangan:
+*.ckpt
+*.h5
+*.onnx
+oral_output/models/*_epoch*.pt

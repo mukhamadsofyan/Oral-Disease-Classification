@@ -1,0 +1,10 @@
+,precision,recall,f1-score,support
+calculus,0.9535,0.9762,0.9647,42.0
+caries,0.7308,0.7037,0.717,27.0
+gingivitis,0.9504,0.9504,0.9504,121.0
+hypodontia,0.9297,1.0,0.9636,119.0
+mouth_ulcer,1.0,0.9412,0.9697,34.0
+tooth_discoloration,0.8824,0.625,0.7317,24.0
+accuracy,0.9292,0.9292,0.9292,0.9292
+macro avg,0.9078,0.8661,0.8828,367.0
+weighted avg,0.928,0.9292,0.9266,367.0
