@@ -176,6 +176,7 @@ _IC = {
  "layers": '<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/>',
  "alert": '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.4"/>',
  "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+ "pin": '<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/>',
  "arrow": '<path d="M5 12h14M13 6l6 6-6 6"/>',
 }
 
@@ -203,7 +204,7 @@ def logo(dark=False) -> str:
 def ring(p: float, color: str, size=132) -> str:
     r = 54; c = 2 * np.pi * r
     return (f'<svg viewBox="0 0 140 140" width="{size}"><circle cx="70" cy="70" r="{r}" fill="none" stroke="#E6EDFB" stroke-width="13"/>'
-            f'<circle cx="70" cy="70" r="{r}" fill="none" stroke="{color}" stroke-width="13" stroke-linecap="round" stroke-dasharray="{c * p:.1f} {c:.1f}" transform="rotate(-90 70 70)"/>'
+            f'<circle class="rg" cx="70" cy="70" r="{r}" fill="none" stroke="{color}" stroke-width="13" stroke-linecap="round" stroke-dasharray="{c * p:.1f} {c:.1f}" transform="rotate(-90 70 70)"/>'
             f'<text x="70" y="78" text-anchor="middle" font-size="30" font-weight="800" fill="#0A1F66" font-family="Outfit,sans-serif">{p * 100:.0f}%</text></svg>')
 
 
@@ -223,6 +224,18 @@ def lis(items) -> str: return "".join(f"<li>{esc(i)}</li>" for i in items)
 @st.cache_data(show_spinner=False)
 def sample_photos() -> dict:
     out = {}
+    sdir = HERE / "assets" / "samples"                      # foto contoh yang ikut di repo (dibuat make_samples.py)
+    if sdir.is_dir():
+        for f in sorted(sdir.iterdir()):
+            if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+                try:
+                    im = Image.open(f).convert("RGB"); im.thumbnail((520, 520))
+                    b = io.BytesIO(); im.save(b, "JPEG", quality=84)
+                    out[key_of(f.stem)] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+                except Exception:
+                    pass
+        if len(out) >= 4:
+            return out
     for p in [os.environ.get("DATA_DIR", ""), HERE.parent / "data", HERE / "data"]:
         root = Path(p) if p else None
         if not root or not root.is_dir():
@@ -289,7 +302,7 @@ def avatar(size=56, radius=18) -> str:
 def maker_section() -> str:
     ph = maker_photo()
     big = (f'<img src="{ph}" alt="Foto {esc(OWNER)}">' if ph else f'<div class="bigav">{initials()}</div>')
-    return f"""<div class="sec c" style="padding-top:84px"><span class="kick">Di balik proyek</span><h2>Dibuat oleh</h2></div>
+    return f"""<div class="sec c" style="padding-top:84px"><span class="kick">Di balik proyek</span><h2>Dibuat <em>oleh</em></h2></div>
     <div class="maker"><div class="mph">{big}</div><div class="mtx"><span class="role">Mahasiswa · Ujian Akhir Machine Learning 2026</span>
       <h3>{esc(OWNER)}</h3><div class="muted">NIM {NIM} · {INSTITUTION}</div>
       <p>GigiLens adalah proyek klasifikasi citra penyakit gigi dan mulut. Dua model deep learning dibandingkan secara adil, hasilnya dijelaskan dengan Grad-CAM, lalu dipasang dalam aplikasi web agar mudah dicoba.</p>
@@ -315,7 +328,7 @@ def best_accuracy() -> str | None:
 
 CSS = """
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap');
 :root{--navy:#0A1F66;--royal:#0B2E8A;--blue:#2F6BFF;--sky:#7FB0FF;--ice:#EEF3FD;--paper:#F5F8FE;--ink:#0E1B3D;--mute:#5B6B8C;--line:#DDE6F6;--ok:#12A36B;--warn:#F59E0B;--bad:#E5484D}
 html,body,.stApp,[class*="css"]{font-family:'Inter',sans-serif}
 .stApp{background:#fff;color:var(--ink)}body{overflow-x:hidden}
@@ -493,6 +506,187 @@ details.faq summary{padding:16px 18px;font-size:1rem}details.faq .a{padding:0 18
 .st-key-upcard div[data-testid="stColumn"]{min-width:calc(33% - 8px)!important;flex:1 1 30%!important;width:auto!important}
 .st-key-upcard button{padding:.4rem .5rem;font-size:.85rem}
 }
+/* ======== PREMIUM LAYER ======== */
+:root{--navy:#081437;--royal:#0E2A78;--blue:#3569FF;--ice:#EEF2FC;--paper:#F6F8FC;--line:#E3E9F5;--gold:#C9A961;--serif:'Fraunces',Georgia,'Times New Roman',serif;--ease:cubic-bezier(.2,.7,.2,1)}
+html{scroll-behavior:smooth}
+::selection{background:#3569FF;color:#fff}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#C9D5F0;border-radius:99px;border:2px solid #fff}
+h1,h2,h3,h4{letter-spacing:-.025em}
+.hero h1 em,.sec h2 em,.cta h2 em,.dark h2 em{font-family:var(--serif)!important;font-style:italic;font-weight:500;letter-spacing:-.02em}
+.sec h2 em{color:var(--blue)}.dark h2 em{color:#9CC0FF}.cta h2 em{color:#CFE0FF}
+/* navbar */
+.topnav .wrap{height:66px;border-radius:999px;padding:0 9px 0 24px;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(22px);-webkit-backdrop-filter:saturate(180%) blur(22px);border:1px solid rgba(255,255,255,.6);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 22px 44px -14px rgba(4,12,48,.5),0 0 0 1px rgba(8,20,55,.05)}
+.links a{font-size:.92rem;padding:10px 19px;border-radius:999px;color:#44527A!important}
+.links a:hover{background:rgba(8,20,55,.06);color:var(--navy)!important}
+.links a.on{background:#0B1B4D;color:#fff!important}.links a.on:after{display:none}
+.navcta{border-radius:999px;background:linear-gradient(180deg,#4F80FF,#2850E0);box-shadow:0 1px 0 rgba(255,255,255,.4) inset,0 12px 24px -8px rgba(53,105,255,.7);padding:13px 23px}
+/* tombol: kilau saat hover */
+.btn,.navcta{position:relative;overflow:hidden}
+.btn:after,.navcta:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-130%);transition:transform .8s var(--ease);pointer-events:none}
+.btn:hover:after,.navcta:hover:after{transform:translateX(130%)}
+/* hero */
+.hero{background:radial-gradient(1000px 560px at 78% -10%,rgba(63,110,255,.55),transparent 62%),radial-gradient(700px 500px at 0% 110%,rgba(34,211,238,.14),transparent 60%),linear-gradient(160deg,#0A1B4D 0%,#060F2E 100%);padding:146px 0 140px}
+.gridbg,.phead:before{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 70% 30%,#000 0,transparent 75%);mask-image:radial-gradient(ellipse 70% 80% at 70% 30%,#000 0,transparent 75%);pointer-events:none}
+.phead:before{content:"";border:0;border-radius:0;width:auto;height:auto;left:0;bottom:0}
+.phead{background:radial-gradient(800px 400px at 85% -20%,rgba(63,110,255,.5),transparent 62%),linear-gradient(160deg,#0A1B4D,#060F2E)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#CFE0FF;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);padding:8px 16px;border-radius:99px;margin-bottom:26px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,169,97,.2)}
+.hero h1{font-size:4.5rem;line-height:1.02;letter-spacing:-.04em;margin-bottom:24px}
+.hero h1 em{background:linear-gradient(100deg,#8FB8FF,#E1ECFF 65%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.sub{font-size:1.18rem;color:#C9D8FF}
+.pill{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.btn.w{box-shadow:0 18px 36px -10px rgba(0,0,0,.5)}
+.collage{background:transparent;gap:16px;margin-bottom:30px}
+.tile{border-radius:28px!important;box-shadow:0 34px 60px -24px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.14) inset}
+.tile:nth-child(even){transform:translateY(30px)}
+.tile .cap{background:rgba(255,255,255,.14);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.25);font-weight:600;letter-spacing:.02em}
+.flt{position:absolute;right:-12px;top:-18px;z-index:4;display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:600;font-size:.82rem;padding:10px 16px;border-radius:99px;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+.flt i{width:8px;height:8px;border-radius:50%;background:#34D399;box-shadow:0 0 0 0 rgba(52,211,153,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 9px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+.rate{border-radius:20px;box-shadow:0 28px 50px -14px rgba(0,0,0,.5)}
+.hgrid>div:first-child{animation:up .9s var(--ease) both}.collage{animation:up 1s .12s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+/* statistik + marquee */
+.stat{border-radius:20px;border:1px solid rgba(8,20,55,.06);box-shadow:0 1px 2px rgba(8,20,55,.04),0 28px 50px -22px rgba(8,20,55,.28);transition:transform .3s var(--ease)}
+.stat:hover{transform:translateY(-3px)}
+.stat .sic{background:linear-gradient(135deg,#EEF3FF,#fff);border:1px solid var(--line)}
+.marq{margin:56px 0 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mq{display:flex;width:max-content;gap:48px;animation:mq 42s linear infinite}
+.mq span{display:inline-flex;align-items:center;gap:12px;font:600 1.05rem 'Outfit','Inter',system-ui,sans-serif;color:#7C89A8;white-space:nowrap;letter-spacing:-.01em}
+.mq span i{width:8px;height:8px;border-radius:50%}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* seksi */
+.sec h2{font-size:2.9rem;line-height:1.08;letter-spacing:-.035em;font-weight:700}
+.kick{background:transparent;border:1px solid var(--line);color:var(--royal);letter-spacing:.14em;font-size:.72rem;padding:8px 16px;display:inline-flex;align-items:center;gap:9px}
+.kick:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.dark .kick,.phead .kick{border-color:rgba(255,255,255,.22);color:#DCE7FF;background:rgba(255,255,255,.05)}
+.cond{border-radius:24px;box-shadow:0 1px 2px rgba(8,20,55,.04);transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
+.cond:hover{transform:translateY(-7px);box-shadow:0 36px 60px -26px rgba(8,20,55,.4);border-color:color-mix(in srgb,var(--c) 45%,#fff)}
+.cond .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(8,20,55,.4))}
+.cond .im .tg{z-index:1;background:rgba(255,255,255,.94);box-shadow:0 6px 16px -6px rgba(0,0,0,.3)}
+.cond .im svg{z-index:1;filter:drop-shadow(0 14px 20px rgba(0,0,0,.25))}
+.cond .more{transition:gap .25s}.cond:hover .more{gap:11px}
+.feat{background:linear-gradient(180deg,#fff,#F9FBFF);box-shadow:0 1px 2px rgba(8,20,55,.04);border-radius:24px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.feat:hover{box-shadow:0 36px 60px -26px rgba(8,20,55,.3)}
+.fic{background:var(--ice);color:var(--blue);box-shadow:none;border:1px solid #D7E2FA;border-radius:18px;transition:.3s}
+.feat:hover .fic{background:var(--blue);color:#fff;border-color:var(--blue);box-shadow:0 14px 28px -8px rgba(53,105,255,.6)}
+.dark{background:radial-gradient(900px 420px at 100% 0,rgba(63,110,255,.45),transparent 60%),radial-gradient(600px 300px at 0 100%,rgba(201,169,97,.12),transparent 60%),linear-gradient(160deg,#0A1B4D,#060F2E)}
+.step{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);box-shadow:0 1px 0 rgba(255,255,255,.12) inset;transition:transform .35s var(--ease)}
+.step:hover{transform:translateY(-5px)}
+.step .n{width:54px;height:54px;background:transparent;border:1px solid rgba(201,169,97,.75);color:#EBD9A8;font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.6rem;box-shadow:0 0 0 6px rgba(201,169,97,.08)}
+.mcard{border-radius:24px;box-shadow:0 1px 2px rgba(8,20,55,.04);transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.mcard:hover{transform:translateY(-5px);box-shadow:0 36px 60px -26px rgba(8,20,55,.3)}
+.mcard .big{font-family:var(--serif);font-style:italic;font-weight:500;color:#EDF2FF;font-size:8rem;line-height:1}
+details.faq{border-radius:18px;box-shadow:0 1px 2px rgba(8,20,55,.03)}
+.cta{background:radial-gradient(520px 320px at 92% 0,rgba(255,255,255,.2),transparent 60%),linear-gradient(135deg,#3569FF,#0E2A78);border-radius:32px;box-shadow:0 40px 70px -28px rgba(53,105,255,.6)}
+.maker{border-radius:32px;box-shadow:0 1px 2px rgba(8,20,55,.04),0 40px 70px -34px rgba(8,20,55,.35)}
+.mph img,.bigav{box-shadow:0 28px 50px -18px rgba(8,20,55,.5),0 0 0 8px var(--ice),0 0 0 9px #D7E2FA}
+.role{background:transparent;border:1px solid #D7E2FA}
+/* footer */
+.foot{background:linear-gradient(180deg,#07123A,#040B24);border-top:1px solid rgba(201,169,97,.35);position:relative;overflow:hidden}
+.fwm{font-family:'Outfit','Inter',system-ui,sans-serif;font-weight:800;font-size:clamp(4rem,15vw,12.5rem);line-height:.85;letter-spacing:-.05em;text-align:center;margin-top:30px;background:linear-gradient(180deg,rgba(255,255,255,.13),rgba(255,255,255,0) 85%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none;white-space:nowrap}
+.fb{margin-top:6px;padding-right:84px}
+.fab{background:linear-gradient(180deg,#4F80FF,#2850E0)}
+/* kartu hasil + widget */
+.card,.st-key-upcard{border-radius:22px;box-shadow:0 1px 2px rgba(8,20,55,.04),0 30px 54px -30px rgba(8,20,55,.28)}
+.res{border-radius:24px;border-top-width:5px;box-shadow:0 1px 2px rgba(8,20,55,.04),0 40px 70px -32px rgba(8,20,55,.38)}
+.stepper{box-shadow:0 1px 2px rgba(8,20,55,.04),0 24px 44px -24px rgba(8,20,55,.3)}
+.st.now span{background:linear-gradient(180deg,#4F80FF,#2850E0)}
+[data-testid="stFileUploaderDropzone"]{background:linear-gradient(180deg,#F8FAFF,#fff);border:1.5px dashed #9DB6F5;border-radius:18px;transition:.25s}
+[data-testid="stFileUploaderDropzone"]:hover{border-color:var(--blue);background:#F2F6FF}
+.stButton>button{border-radius:999px;border:1px solid var(--line);font-weight:600;transition:.25s}
+.stButton>button:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-1px);box-shadow:0 10px 20px -10px rgba(53,105,255,.5)}
+button[data-baseweb="tab"][aria-selected="true"]{color:var(--blue)}
+div[data-baseweb="tab-highlight"]{background:var(--blue)!important;height:3px!important;border-radius:3px}
+details.dd{border-radius:22px}details.dd summary{border-left-width:6px}
+@media(max-width:900px){
+.hero{padding-top:176px;padding-bottom:110px}.hero h1{font-size:2.75rem;letter-spacing:-.035em}.eyebrow{font-size:.66rem;letter-spacing:.1em;padding:7px 13px;margin-bottom:18px}
+.topnav .wrap{border-radius:24px;padding:10px 12px 8px;height:auto}.links a.on{padding:9px 14px}
+.tile:nth-child(even){transform:none}.collage{margin-bottom:34px;gap:10px}.flt{right:4px;top:-16px;font-size:.74rem;padding:8px 13px}
+.sec h2{font-size:2rem}.mcard .big{font-size:6rem}.fwm{font-size:21vw;margin-top:18px}.marq{margin-top:36px}.mq{gap:30px}
+}
+
+/* ======== POLES V2 ======== */
+.topnav .wrap{background:rgba(255,255,255,.97);border-color:rgba(255,255,255,.9)}
+.res{border-top:1px solid var(--line);position:relative;overflow:hidden}
+.res:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 55%,#fff))}
+.st-key-slidebox{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 22px 8px;box-shadow:0 1px 2px rgba(8,20,55,.04),0 30px 54px -30px rgba(8,20,55,.28)}
+.st-key-slidebox [data-testid="stCaptionContainer"]{text-align:center;padding-top:6px}
+details.dd summary{border-left:0;padding:20px 24px}
+details.dd summary svg{box-sizing:content-box;width:34px;padding:11px 12px;border-radius:18px;background:color-mix(in srgb,var(--c) 11%,#fff);border:1px solid color-mix(in srgb,var(--c) 28%,#fff)}
+details.dd[open] summary{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 7%,#fff),#fff)}
+details.dd[open]{border-color:color-mix(in srgb,var(--c) 35%,#fff)}
+.bestline{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}.bestline h3{margin:0;font-size:1.7rem}
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:22px 0 24px}
+.mt{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:0 1px 2px rgba(8,20,55,.04),0 24px 44px -28px rgba(8,20,55,.3)}
+.mt span{display:block;color:var(--mute);font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.mt b{display:block;font:800 2.1rem 'Outfit','Inter',system-ui,sans-serif;color:var(--royal);letter-spacing:-.03em;margin-top:6px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:0 24px 44px -32px rgba(8,20,55,.3)}
+table.rt{width:100%;border-collapse:collapse;font-size:.94rem;min-width:520px}
+table.rt th{background:var(--paper);color:var(--mute);font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-align:right;padding:14px 18px}
+table.rt th:first-child,table.rt td.mn{text-align:left}
+table.rt td{padding:15px 18px;text-align:right;border-top:1px solid var(--line);font-variant-numeric:tabular-nums;color:var(--ink)}
+table.rt td.mn{font-weight:700}table.rt td.mn em{font-style:normal;margin-left:10px;background:#E6F7EF;color:#0B7B55;font-size:.68rem;font-weight:700;padding:3px 9px;border-radius:99px;letter-spacing:.04em;text-transform:uppercase}
+table.rt td.top{color:#0B7B55;font-weight:800}
+.subh{font-size:1.2rem;margin:30px 0 12px}
+@media(max-width:900px){.mgrid{grid-template-columns:1fr 1fr;gap:12px}.mt{padding:14px 16px}.mt b{font-size:1.5rem}.st-key-slidebox{padding:14px 14px 4px}details.dd summary svg{width:26px;padding:9px 10px}}
+
+.bar{grid-template-columns:136px 1fr 52px}
+/* ======== ANIMASI: WEB HIDUP ======== */
+@property --v{syntax:'<integer>';initial-value:0;inherits:false}
+.cnt{--v:var(--t,0);counter-reset:n var(--v);animation:count 1.8s .6s cubic-bezier(.2,.7,.2,1) backwards}
+.cnt:before{content:counter(n)}
+@keyframes count{from{--v:0}}
+/* hero: masuk bertahap */
+.hgrid>div:first-child{animation:none}
+.hgrid>div:first-child>*{animation:up .9s var(--ease) both}
+.hgrid>div:first-child>:nth-child(1){animation-delay:.05s}.hgrid>div:first-child>:nth-child(2){animation-delay:.15s}.hgrid>div:first-child>:nth-child(3){animation-delay:.28s}
+.hgrid>div:first-child>:nth-child(4){animation-delay:.4s}.hgrid>div:first-child>:nth-child(5){animation-delay:.52s}.hgrid>div:first-child>:nth-child(6){animation-delay:.64s}
+.collage{animation:none}
+.collage>.tile{animation:up 1s var(--ease) both,bob 6s ease-in-out infinite}
+.collage>.tile:nth-child(1){animation-delay:.15s,1.2s}.collage>.tile:nth-child(2){animation-delay:.3s,2s}.collage>.tile:nth-child(3){animation-delay:.45s,.4s}.collage>.tile:nth-child(4){animation-delay:.6s,2.8s}
+@keyframes bob{50%{translate:0 -10px}}
+.rate{animation:up 1s .8s var(--ease) both,bob 7s 2s ease-in-out infinite}
+.flt{animation:up 1s 1s var(--ease) both}
+.gridbg{animation:gridmove 14s linear infinite}@keyframes gridmove{to{background-position:56px 56px}}
+.hero h1 em{background-size:220% 100%;animation:shimmer 5s ease-in-out infinite alternate}@keyframes shimmer{to{background-position:100% 0}}
+/* ilustrasi di tile */
+.tile.ill svg{animation:tilt 5s ease-in-out infinite}@keyframes tilt{50%{rotate:-5deg;scale:1.06}}
+.tile.ill:nth-child(3) svg{animation-delay:-1.5s}.tile.ill:nth-child(4) svg{animation-delay:-3s}
+.pc{transform-origin:60px 60px;animation:hpulse 2.6s ease-in-out infinite}.pc.p2{animation-delay:.25s}.pc.p3{animation-delay:.5s}
+@keyframes hpulse{50%{transform:scale(1.14)}}
+.scan{position:absolute;left:0;right:0;height:46px;top:-46px;background:linear-gradient(180deg,transparent,rgba(160,200,255,.55),transparent);border-bottom:2px solid rgba(190,220,255,.9);animation:scan 3.2s ease-in-out infinite}
+@keyframes scan{0%{top:-46px;opacity:0}15%{opacity:1}85%{opacity:1}100%{top:100%;opacity:0}}
+/* mikro-interaksi */
+.ic{transition:translate .25s var(--ease)}.btn:hover .ic,.cond:hover .more .ic,.navcta:hover .ic{translate:4px 0}
+.cond:hover .im svg{animation:wig .7s ease}@keyframes wig{30%{rotate:-7deg}60%{rotate:6deg}}
+.marq:hover .mq{animation-play-state:paused}
+.step .n{animation:ringp 3.2s ease-in-out infinite}@keyframes ringp{50%{box-shadow:0 0 0 12px rgba(201,169,97,0)}}
+.cta .btn{animation:cpulse 2.8s ease-in-out infinite}@keyframes cpulse{50%{box-shadow:0 12px 30px rgba(0,0,0,.25),0 0 0 10px rgba(255,255,255,.12)}}
+details.faq[open] .a,details.dd[open] .in{animation:fadeIn .5s var(--ease)}@keyframes fadeIn{from{opacity:0;translate:0 -8px}}
+/* hasil pemeriksaan */
+.res{animation:up .8s var(--ease) both}.st-key-slidebox{animation:up .8s .1s var(--ease) both}
+.rg{animation:draw 1.5s .2s var(--ease) both}@keyframes draw{from{stroke-dasharray:0 400}}
+.trk i{animation:grow 1.1s .15s var(--ease) both}.bar:nth-child(2) .trk i{animation-delay:.25s}.bar:nth-child(3) .trk i{animation-delay:.35s}.bar:nth-child(4) .trk i{animation-delay:.45s}.bar:nth-child(5) .trk i{animation-delay:.55s}.bar:nth-child(6) .trk i{animation-delay:.65s}
+@keyframes grow{from{width:0}}
+.stepper .st.done span{animation:pop .5s var(--ease)}@keyframes pop{from{scale:.4;opacity:0}60%{scale:1.2}}
+[data-testid="stFileUploaderDropzone"]{animation:dz 3s ease-in-out infinite}@keyframes dz{50%{box-shadow:0 0 0 7px rgba(53,105,255,.08)}}
+/* muncul saat di-scroll (browser yang mendukung; lainnya tampil biasa) */
+@supports (animation-timeline:view()){
+.cond,.feat,.step,.mcard,.stat,.mt,details.faq,.maker,.cta,.card,.sec>h2,.sec>.kick,.sec>p.lead,.tw,.bestline,details.dd{animation:reveal linear backwards;animation-timeline:view();animation-range:entry 0% entry 60%}
+.grid3>:nth-child(3n+2),.steps>:nth-child(3n+2),.stats>:nth-child(4n+2){animation-range:entry 8% entry 68%}
+.grid3>:nth-child(3n),.steps>:nth-child(3n),.stats>:nth-child(4n+3){animation-range:entry 16% entry 76%}
+.stats>:nth-child(4n){animation-range:entry 24% entry 84%}
+.maker .mph img{animation:reveal linear backwards;animation-timeline:view();animation-range:entry 10% entry 70%}
+}
+@keyframes reveal{from{opacity:0;transform:translateY(40px) scale(.97)}}
+@supports (animation-timeline:scroll()){
+.topnav .wrap{animation:navs linear both;animation-timeline:--pg;animation-range:0 160px}
+.stApp{timeline-scope:--pg}[data-testid="stMain"]{scroll-timeline:--pg block}
+}
+@keyframes navs{to{height:56px;background:rgba(255,255,255,.99);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 30px -14px rgba(4,12,48,.6),0 0 0 1px rgba(8,20,55,.08)}}
+@media(max-width:900px){.topnav .wrap{animation:none}.scan{display:none}}
 </style>
 """
 st.markdown(CSS, unsafe_allow_html=True)
@@ -507,7 +701,7 @@ S.setdefault("history", [])
 def navbar(active: str) -> str:
     links = "".join(f'<a href="?p={k}" target="_self" class="{"on" if k == active else ""}">{v}</a>' for k, v in ROUTES.items())
     return (f'<div class="topnav"><div class="wrap"><a href="?p=beranda" target="_self">{logo()}</a><div class="links">{links}</div>'
-            f'<a class="navcta" href="?p=periksa" target="_self">{ic("cam", 19)}Periksa Gratis</a></div></div>')
+            f'<a class="navcta" href="https://www.google.com/maps/search/dokter+gigi+terdekat" target="_blank" rel="noopener">{ic("pin", 19)}Cari Dokter Gigi</a></div></div>')
 
 
 def page_head(k, title, sub, active) -> str:
@@ -524,7 +718,7 @@ def footer() -> str:
       <div><h5>Navigasi</h5>{"".join(f'<a href="?p={k}" target="_self">{v}</a>' for k, v in ROUTES.items())}</div>
       <div><h5>Kondisi</h5>{"".join(f'<a href="?p=penyakit" target="_self">{esc(d["tag"])}</a>' for d in KB.values())}</div>
       <div><h5>Proyek</h5><p style="margin-top:0">Ujian Akhir Machine Learning 2026<br>{OWNER}<br>NIM {NIM}<br>{INSTITUTION}</p><a href="{DATASET_URL}" target="_blank">Sumber dataset ↗</a></div></div>
-      <div class="fb"><span>© {datetime.now().year} {OWNER}. Hak cipta dilindungi.</span><span>Hasil bukan diagnosis medis. Konsultasikan ke dokter gigi.</span></div></div></div>{fab()}'''
+      <div class="fwm" aria-hidden="true">GigiLens</div><div class="fb"><span>© {datetime.now().year} {OWNER}. Hak cipta dilindungi.</span><span>Hasil bukan diagnosis medis. Konsultasikan ke dokter gigi.</span></div></div></div>{fab()}'''
 
 
 def cond_card(k: str, d: dict, photos: dict) -> str:
@@ -537,58 +731,72 @@ def cond_card(k: str, d: dict, photos: dict) -> str:
 
 # ================================================================== halaman
 def page_home():
+    MARQUEE = ''.join(f'<span><i style="background:{d["color"]}"></i>{esc(d["name"])}</span>' for d in KB.values())
     photos = sample_photos()
     order = [k for k in KB if k in photos][:4]
     tiles = []
-    if len(order) >= 4:
-        tiles = [f'<div class="tile" style="background-image:url({photos[k]})"><span class="cap">{esc(KB[k]["tag"])}</span></div>' for k in order]
-    else:
+    if True:                                                  # hero memakai ilustrasi, bukan foto klinis
         spec = [("#2F6BFF", "#0B2E8A", "Foto intraoral", tooth_svg("#2F6BFF", 80, plain=True)),
-                ("#F59E0B", "#E5484D", "Peta Grad-CAM", '<svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="#E5484D" opacity=".55"/><circle cx="60" cy="60" r="32" fill="#F59E0B" opacity=".75"/><circle cx="60" cy="60" r="14" fill="#FDE68A"/></svg>'),
+                ("#F59E0B", "#E5484D", "Peta Grad-CAM", '<svg width="120" height="120" viewBox="0 0 120 120"><circle class="pc p1" cx="60" cy="60" r="50" fill="#E5484D" opacity=".55"/><circle class="pc p2" cx="60" cy="60" r="32" fill="#F59E0B" opacity=".75"/><circle class="pc p3" cx="60" cy="60" r="14" fill="#FDE68A"/></svg>'),
                 ("#12A36B", "#0B7B55", "2 model AI", tooth_svg("#12A36B", 80, plain=True)),
                 ("#8E5BD1", "#5B33A8", "Saran perawatan", tooth_svg("#8E5BD1", 80, plain=True))]
-        tiles = [f'<div class="tile ill" style="--c1:{a};--c2:{b}">{svg}<span class="cap">{esc(t)}</span></div>' for a, b, t, svg in spec]
+        SCAN = '<span class="scan"></span>'
+        tiles = [f'<div class="tile ill" style="--c1:{a};--c2:{b}">{svg}<span class="cap">{esc(t)}</span>{SCAN if i == 0 else ""}</div>' for i, (a, b, t, svg) in enumerate(spec)]
     acc = best_accuracy()
-    rate = (f'<div class="rate"><div class="rico">{ic("target", 26)}</div><div><b>{acc}</b><span>akurasi terbaik pada data uji</span></div></div>' if acc
-            else '<div class="rate"><div class="rico">{ic("target", 26)}</div><div><b>2 model</b><span>dibandingkan + Grad-CAM</span></div></div>')
+    _ai, _, _ad = (acc or '').rstrip('%').partition('.')
+    acc_html = (f'<b class="cnt" style="--t:{_ai}">{("." + _ad) if _ad else ""}%</b>' if acc else '')
+    rate = (f'<div class="rate"><div class="rico">{ic("target", 26)}</div><div>{acc_html}<span>akurasi terbaik pada data uji</span></div></div>' if acc
+            else f'<div class="rate"><div class="rico">{ic("target", 26)}</div><div><b>2 model</b><span>dibandingkan + Grad-CAM</span></div></div>')
     n_models = len(list(MODEL_DIR.glob("*_best.pt"))) if MODEL_DIR else 2
     st.markdown(f'''{navbar("beranda")}
-    <div class="full hero"><div class="wrap"><div class="hgrid"><div>
+    <div class="full hero"><div class="gridbg"></div><div class="wrap"><div class="hgrid"><div>
+      <span class="eyebrow"><i></i>Deep learning · Grad-CAM · 6 kondisi</span>
       <h1>Periksa Gigi Lewat <em>Satu Foto</em></h1>
       <p class="sub">Pemeriksa awal kondisi gigi dan mulut berbasis AI.<br><b>2 model deep learning</b> | <b>6 kondisi</b> dikenali, lengkap dengan <b>penjelasan visual</b>.</p>
       <div class="pills"><span class="pill"><i>{ic("check", 12, 3)}</i>Gratis, tanpa daftar</span><span class="pill"><i>{ic("check", 12, 3)}</i>Hasil &lt; 1 menit</span><span class="pill"><i>{ic("check", 12, 3)}</i>Foto tidak disimpan</span></div>
       <div class="herocta"><a class="btn w" href="?p=periksa" target="_self">{ic("cam", 20)}Mulai Periksa</a><a class="btn o" href="?p=penyakit" target="_self">Pelajari Penyakit</a></div>
       <div class="byline">{avatar(44, 14)}<span>Dibuat oleh <b>{OWNER}</b></span></div></div>
-      <div class="collage">{"".join(tiles)}{rate}</div></div></div></div>
+      <div class="collage">{"".join(tiles)}<div class="flt"><i></i>Grad-CAM aktif</div>{rate}</div></div></div></div>
     <div class="stats"><div class="stat"><div class="sic">{tooth_svg("#2F6BFF", 26, plain=True)}</div><div><b>6</b><span>kondisi dikenali</span></div></div>
       <div class="stat"><div class="sic">{ic("cpu", 26)}</div><div><b>{n_models}</b><span>model deep learning</span></div></div>
       <div class="stat"><div class="sic">{ic("search", 26)}</div><div><b>Grad-CAM</b><span>penjelasan keputusan</span></div></div>
       <div class="stat"><div class="sic">{ic("bolt", 26)}</div><div><b>&lt; 1 menit</b><span>per pemeriksaan</span></div></div></div>
-    <div class="sec c"><span class="kick">Kondisi yang dikenali</span><h2>Enam masalah gigi dan mulut yang umum</h2>
+    <div class="marq" aria-hidden="true"><div class="mq">{MARQUEE}{MARQUEE}</div></div>
+    <div class="sec c"><span class="kick">Kondisi yang dikenali</span><h2>Enam masalah gigi dan mulut yang <em>umum</em></h2>
       <p class="lead">Model dilatih untuk membedakan kondisi berikut dari foto intraoral. Pilih salah satu untuk mengenal ciri dan perawatannya.</p></div>
     <div class="grid3 cgrid">{"".join(cond_card(k, d, photos) for k, d in KB.items())}</div>
     <div class="seeall"><a class="btn line" href="?p=penyakit" target="_self">Lihat semua penyakit {ic("arrow", 18)}</a></div>
-    <div class="full dark"><div class="wrap"><div class="sec c" style="padding:0"><span class="kick">Cara kerja</span><h2>Tiga langkah, kurang dari satu menit</h2>
+    <div class="full dark"><div class="wrap"><div class="sec c" style="padding:0"><span class="kick">Cara kerja</span><h2>Tiga langkah, kurang dari <em>satu menit</em></h2>
       <p class="lead">Dari foto sampai saran perawatan, semuanya jelas dan bisa dilihat alasannya.</p></div>
       <div class="steps"><div class="step"><div class="n">1</div><h3>Foto bagian mulut</h3><p>Cahaya cukup, fokus pada gigi atau gusi yang dikeluhkan, jarak sekitar 5-10 cm.</p></div>
         <div class="step"><div class="n">2</div><h3>Dua model membaca</h3><p>MobileNetV2 dan EfficientNetB0 menebak kondisi secara terpisah, lalu hasilnya dibandingkan.</p></div>
         <div class="step"><div class="n">3</div><h3>Lihat alasan dan saran</h3><p>Geser foto untuk melihat peta Grad-CAM, lalu baca ciri, perawatan, dan kapan ke dokter gigi.</p></div></div></div></div>
-    <div class="sec c" style="padding-top:84px"><span class="kick">Teknologi</span><h2>Dua model, satu tujuan</h2><p class="lead">Keduanya dilatih dengan cara yang sama agar perbandingannya adil.</p></div>
+    <div class="sec c" style="padding-top:84px"><span class="kick">Teknologi</span><h2>Dua model, satu <em>tujuan</em></h2><p class="lead">Keduanya dilatih dengan cara yang sama agar perbandingannya adil.</p></div>
     <div class="grid2"><div class="mcard"><div class="big">01</div><span class="tagm">RINGAN · CEPAT</span><h3>MobileNetV2</h3><ul><li>Sekitar 2,2 juta parameter</li><li>Cocok untuk ponsel dan hosting gratis</li><li>Depthwise separable convolution</li></ul></div>
       <div class="mcard"><div class="big">02</div><span class="tagm">AKURAT · EFISIEN</span><h3>EfficientNetB0</h3><ul><li>Sekitar 4,0 juta parameter</li><li>Skala lebar, kedalaman, resolusi bersama</li><li>Blok squeeze-and-excitation</li></ul></div></div>
-    <div class="sec c"><span class="kick">Mengapa GigiLens</span><h2>Dibuat agar bisa dipercaya, bukan sekadar menebak</h2></div>
+    <div class="sec c"><span class="kick">Mengapa GigiLens</span><h2>Dibuat agar bisa <em>dipercaya</em>, bukan sekadar menebak</h2></div>
     <div class="grid3"><div class="feat"><div class="fic">{ic("eye", 28)}</div><h3>Bisa dilihat alasannya</h3><p>Setiap hasil disertai peta Grad-CAM, sehingga Anda tahu bagian foto mana yang dipakai model.</p></div>
       <div class="feat"><div class="fic">{ic("layers", 28)}</div><h3>Dua model sebagai pembanding</h3><p>MobileNetV2 dan EfficientNetB0 menilai foto yang sama. Bila berbeda pendapat, Anda diberi tahu.</p></div>
       <div class="feat"><div class="fic">{ic("alert", 28)}</div><h3>Jujur saat tidak yakin</h3><p>Bila keyakinan di bawah 60%, hasilnya "Belum yakin", bukan tebakan yang dipaksakan.</p></div></div>
-    <div class="sec"><div class="c" style="text-align:center"><span class="kick">FAQ</span><h2>Pertanyaan yang sering diajukan</h2></div><div style="max-width:820px;margin:30px auto 0">
+    <div class="sec"><div class="c" style="text-align:center"><span class="kick">FAQ</span><h2>Pertanyaan yang <em>sering</em> diajukan</h2></div><div style="max-width:820px;margin:30px auto 0">
       <details class="faq" open><summary>Apakah hasilnya diagnosis dokter?</summary><div class="a">Bukan. Ini perkiraan awal dari model dan hanya untuk edukasi. Diagnosis dan rencana perawatan tetap oleh dokter gigi.</div></details>
       <details class="faq"><summary>Foto seperti apa yang cocok?</summary><div class="a">Foto dari dalam mulut (intraoral) dengan cahaya terang, fokus, dan dekat. Foto selfie wajah atau foto gigi dari jauh tidak cocok.</div></details>
       <details class="faq"><summary>Apakah foto saya disimpan?</summary><div class="a">Aplikasi ini tidak menyimpan foto. Foto hanya diproses di memori selama sesi berjalan.</div></details>
       <details class="faq"><summary>Mengapa hasilnya "Belum yakin"?</summary><div class="a">Bila keyakinan model di bawah 60%, aplikasi tidak memaksa menebak. Foto ulang lebih dekat dan terang, atau periksakan ke dokter gigi.</div></details>
       <details class="faq"><summary>Apa itu Grad-CAM?</summary><div class="a">Peta panas yang menunjukkan bagian foto yang paling memengaruhi keputusan model. Bila area terang jatuh di luar bagian yang bermasalah, hasilnya perlu dicurigai.</div></details></div></div>
     {maker_section()}
-    <div class="cta"><div><h2>Siap memeriksa kondisi gigi Anda?</h2><p>Unggah satu foto dan lihat hasilnya sekarang. Gratis dan tanpa daftar.</p></div><a class="btn w" href="?p=periksa" target="_self">{ic("cam", 20)}Periksa Sekarang</a></div>
+    <div class="cta"><div><h2>Siap memeriksa <em>kondisi gigi</em> Anda?</h2><p>Unggah satu foto dan lihat hasilnya sekarang. Gratis dan tanpa daftar.</p></div><a class="btn w" href="?p=periksa" target="_self">{ic("cam", 20)}Periksa Sekarang</a></div>
     ''', unsafe_allow_html=True)
+
+
+def best_arch(archs) -> str:
+    """Model dengan F1 macro tertinggi pada data uji (dari tabel hasil training); bila tabel tidak ada, yang pertama."""
+    try:
+        t = pd.read_csv(TABLE_DIR / "perbandingan_model.csv", index_col=0)
+        ok = [a for a in list(archs) + (["Ensemble"] if len(archs) > 1 else []) if a in t.index]
+        return max(ok, key=lambda a: t.loc[a, "f1_macro"]) if ok else archs[0]
+    except Exception:
+        return archs[0]
 
 
 def tips_html():
@@ -646,7 +854,8 @@ def page_check():
                         for c, k in zip(st.columns(3), keys[i:i + 3]):
                             c.button(KB.get(k, {}).get("tag", k), key=f"demo_{k}", on_click=lambda k=k: S.__setitem__("demo", k), **FULL)
                 with st.expander("Pengaturan"):
-                    main_arch = st.selectbox("Model utama", archs, index=len(archs) - 1)
+                    main_arch = st.selectbox("Model utama (untuk Grad-CAM dan ringkasan)", archs + (["Ensemble"] if len(archs) > 1 else []),
+                                             index=(archs + ["Ensemble"]).index(best_arch(archs)))
                     alpha = st.slider("Kekuatan Grad-CAM", 0.2, 0.9, 0.6, 0.05)
         with right:
             st.markdown(f'<div class="card"><h4>Tips foto yang baik</h4>{tips_html()}</div>', unsafe_allow_html=True)
@@ -669,8 +878,14 @@ def page_check():
             st.error("File bukan gambar yang valid."); return
 
         with st.spinner("Memeriksa foto…"):
-            res = {a: run_model(a, img, cam=(a == main_arch)) for a in archs}
-        main = res[main_arch]
+            res = {a: run_model(a, img, cam=True) for a in archs}
+        allres = dict(res)
+        if len(res) > 1:                                       # ensemble = rata-rata probabilitas (sama dengan notebook); Grad-CAM = rata-rata peta kedua model
+            rs = list(res.values())
+            cam_e = np.mean([r["cam"] for r in rs], axis=0)
+            allres["Ensemble"] = dict(arch="Ensemble", names=rs[0]["names"], probs=np.mean([r["probs"] for r in rs], axis=0), base=rs[0]["base"],
+                                      ms=sum(r["ms"] for r in rs), cam=cam_e / (cam_e.max() + 1e-8))
+        main = allres[main_arch]
         names, probs = main["names"], main["probs"]
         top = int(probs.argmax()); d = kb(names[top]); conf = float(probs[top])
         agree = len({int(r["probs"].argmax()) for r in res.values()}) == 1
@@ -685,11 +900,12 @@ def page_check():
         if S.get("sig") != sig:
             S["sig"] = sig
             st.toast("Analisis selesai", icon="✅")
-        st.markdown('<div class="sec" style="padding-top:34px"><span class="kick">Hasil pemeriksaan</span></div>', unsafe_allow_html=True)
+        st.markdown('<div class="sec" style="padding:40px 0 22px"><span class="kick">Hasil pemeriksaan</span></div>', unsafe_allow_html=True)
         a, b = st.columns([1, 1], gap="large", vertical_alignment="center")
         with a:
-            compare_slider(main["base"], overlay(main["base"], main["cam"], alpha))
-            st.caption("Geser garis biru untuk membandingkan foto dengan Grad-CAM (merah/kuning = area yang paling memengaruhi model).")
+            with st.container(key="slidebox"):
+                compare_slider(main["base"], overlay(main["base"], main["cam"], alpha))
+                st.caption("Geser garis biru untuk membandingkan foto dengan Grad-CAM (merah/kuning = area yang paling memengaruhi model).")
         with b:
             st.markdown(f'''<div class="res" style="--c:{color}"><div class="top">{ring(conf, color)}<div><div class="l">Perkiraan kondisi</div>
               <h2>{esc(d["name"]) if sure else "Belum yakin"}</h2><span class="badge">{"Keyakinan memadai" if sure else "Keyakinan rendah"}</span></div></div>
@@ -701,17 +917,20 @@ def page_check():
         st.write("")
         t1, t2, t3 = st.tabs(["Probabilitas", "Saran perawatan", "Laporan"])
         with t1:
-            c1, c2 = st.columns([1.2, 1], gap="large")
-            c1.markdown(f'<div class="card"><h4>Semua kelas · {esc(main_arch)}</h4><br>{bars(names, probs)}</div>', unsafe_allow_html=True)
+            for col, (a_name, r_) in zip(st.columns(len(allres), gap="large"), allres.items()):
+                tag = ' <span class="badge" style="--c:#2F6BFF;font-size:.68rem;padding:3px 10px;margin-left:6px">utama</span>' if a_name == main_arch else ""
+                col.markdown(f'<div class="card"><h4>Semua kelas · {esc(a_name)}{tag}</h4><br>{bars(r_["names"], r_["probs"])}</div>', unsafe_allow_html=True)
+            st.write("")
+            c2 = st.container()
             rows = "".join(f'<tr><td>{esc(r["arch"])}</td><td>{esc(kb(r["names"][int(r["probs"].argmax())])["name"])}</td><td>{r["probs"].max() * 100:.1f}%</td><td>{r["ms"]:.0f} ms</td></tr>' for r in res.values())
-            c2.markdown(f'<div class="card"><h4>Dua model, satu foto</h4><br><table class="cmp"><tr><th>Model</th><th>Prediksi</th><th>Yakin</th><th>Waktu</th></tr>{rows}</table></div>', unsafe_allow_html=True)
+            c2.markdown(f'<div class="card" style="height:auto"><h4>Dua model, satu foto</h4><br><table class="cmp"><tr><th>Model</th><th>Prediksi</th><th>Yakin</th><th>Waktu</th></tr>{rows}</table></div>', unsafe_allow_html=True)
         with t2:
             if not sure:
                 st.info("Karena model belum yakin, tidak ada saran khusus. Periksakan ke dokter gigi bila ada keluhan.")
             else:
                 c1, c2 = st.columns(2, gap="large")
                 c1.markdown(f'<div class="card"><h4>Ciri yang sering tampak</h4><ul class="cl">{lis(d["signs"])}</ul><br><h4>Penyebab umum</h4>{chips(d["causes"])}</div>', unsafe_allow_html=True)
-                c2.markdown(f'<div class="card"><h4>Perawatan awal</h4><ul class="cl">{lis(d["care"])}</ul><div class="doc"><b>🩺 Kapan ke dokter gigi</b><br>{esc(d["doctor"])}</div></div>', unsafe_allow_html=True)
+                c2.markdown(f'<div class="card"><h4>Perawatan awal</h4><ul class="cl">{lis(d["care"])}</ul><div class="doc"><b>Kapan ke dokter gigi</b><br>{esc(d["doctor"])}</div></div>', unsafe_allow_html=True)
         with t3:
             st.download_button("Unduh laporan (HTML)", build_report(fname, main, d, conf, sure, agree, img, alpha),
                                file_name="laporan_gigilens.html", mime="text/html")
@@ -726,8 +945,34 @@ def page_diseases():
         st.markdown("".join(
             f'''<details class="dd" style="--c:{d["color"]}"{" open" if i == 0 else ""}><summary>{tooth_svg(d["color"], 46)}<div><b>{esc(d["name"])}</b><small>{esc(d["what"])}</small></div></summary>
             <div class="in"><div><h4>Ciri</h4><ul class="cl">{lis(d["signs"])}</ul></div><div><h4>Perawatan awal</h4><ul class="cl">{lis(d["care"])}</ul></div>
-            <div><h4>Penyebab umum</h4>{chips(d["causes"])}<div class="doc"><b>🩺 Kapan ke dokter gigi</b><br>{esc(d["doctor"])}</div></div></div></details>'''
+            <div><h4>Penyebab umum</h4>{chips(d["causes"])}<div class="doc"><b>Kapan ke dokter gigi</b><br>{esc(d["doctor"])}</div></div></div></details>'''
             for i, d in enumerate(KB.values())), unsafe_allow_html=True)
+
+
+def results_html(cmp_: pd.DataFrame, eff: pd.DataFrame | None) -> str:
+    cols = [(k, n) for k, n in [("accuracy", "Accuracy"), ("balanced_accuracy", "Balanced acc."), ("f1_macro", "F1 macro"),
+                                ("roc_auc_ovr_macro", "ROC-AUC"), ("kappa", "Kappa")] if k in cmp_.columns]
+    base = [i for i in cmp_.index if i != "Ensemble"] or list(cmp_.index)
+    key = "f1_macro" if "f1_macro" in cmp_.columns else cols[0][0]
+    best = max(base, key=lambda i: cmp_.loc[i, key])
+    cards = "".join(f'<div class="mt"><span>{n}</span><b>{cmp_.loc[best, k] * 100:.1f}%</b></div>' if k == "accuracy" else
+                    f'<div class="mt"><span>{n}</span><b>{cmp_.loc[best, k]:.3f}</b></div>' for k, n in cols if k in ("accuracy", "f1_macro", "roc_auc_ovr_macro", "kappa"))
+    top = {k: cmp_[k].idxmax() for k, _ in cols}
+    head = "".join(f"<th>{n}</th>" for _, n in cols)
+    body = "".join(f'<tr><td class="mn">{esc(i)}{"<em>terbaik</em>" if i == best else ""}</td>' +
+                   "".join(f'<td class="{"top" if top[k] == i else ""}">{cmp_.loc[i, k]:.4f}</td>' for k, _ in cols) + "</tr>" for i in cmp_.index)
+    out = (f'<div class="bestline"><span class="kick">Model terbaik</span><h3>{esc(best)}</h3></div><div class="mgrid">{cards}</div>'
+           f'<div class="tw"><table class="rt"><tr><th>Model</th>{head}</tr>{body}</table></div>')
+    if eff is not None and len(eff):
+        names = {"parameter_total": "Parameter", "ukuran_file_MB": "Ukuran (MB)", "latensi_ms_per_gambar": "Latensi (ms)", "waktu_training_menit": "Training (menit)"}
+        ec = [c for c in names if c in eff.columns]
+        fmt = {"parameter_total": lambda v: f"{int(v):,}".replace(",", "."), "ukuran_file_MB": lambda v: f"{v:.2f}",
+               "latensi_ms_per_gambar": lambda v: f"{v:.1f}", "waktu_training_menit": lambda v: f"{v:.1f}"}
+        low = {c: eff[c].idxmin() for c in ec}
+        eb = "".join(f'<tr><td class="mn">{esc(i)}</td>' + "".join(f'<td class="{"top" if low[c] == i else ""}">{fmt[c](eff.loc[i, c])}</td>' for c in ec) + "</tr>" for i in eff.index)
+        out += (f'<h4 class="subh">Efisiensi</h4><div class="tw"><table class="rt"><tr><th>Model</th>{"".join(f"<th>{names[c]}</th>" for c in ec)}</tr>{eb}</table></div>'
+                '<p class="muted" style="margin-top:10px">Sel yang ditebalkan hijau menandakan nilai terbaik pada kolom itu (metrik: tertinggi, efisiensi: terendah).</p>')
+    return out
 
 
 def page_about():
@@ -744,9 +989,8 @@ def page_about():
         if TABLE_DIR and (TABLE_DIR / "perbandingan_model.csv").exists():
             cmp_ = pd.read_csv(TABLE_DIR / "perbandingan_model.csv", index_col=0)
             keep = [c for c in ["accuracy", "balanced_accuracy", "f1_macro", "roc_auc_ovr_macro", "kappa"] if c in cmp_.columns]
-            st.dataframe(cmp_[keep].round(4), **FULL)
-            if (TABLE_DIR / "efisiensi_model.csv").exists():
-                st.dataframe(pd.read_csv(TABLE_DIR / "efisiensi_model.csv", index_col=0).round(2), **FULL)
+            eff_ = pd.read_csv(TABLE_DIR / "efisiensi_model.csv", index_col=0) if (TABLE_DIR / "efisiensi_model.csv").exists() else None
+            st.markdown(results_html(cmp_, eff_), unsafe_allow_html=True)
             shown = True
             for f in ["10_perbandingan_model.png", "06_confusion_MobileNetV2.png"]:
                 p = TABLE_DIR.parent / "figures" / f
