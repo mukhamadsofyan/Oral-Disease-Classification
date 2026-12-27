@@ -6,7 +6,7 @@ Alat edukasi, bukan pengganti pemeriksaan dokter gigi.
 """
 from __future__ import annotations
 
-import base64, html, io, os, time
+import base64, html, io, json, os, time
 from datetime import datetime
 from pathlib import Path
 
@@ -687,9 +687,122 @@ details.faq[open] .a,details.dd[open] .in{animation:fadeIn .5s var(--ease)}@keyf
 }
 @keyframes navs{to{height:56px;background:rgba(255,255,255,.99);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 14px 30px -14px rgba(4,12,48,.6),0 0 0 1px rgba(8,20,55,.08)}}
 @media(max-width:900px){.topnav .wrap{animation:none}.scan{display:none}}
+/* ======== FIX NAVBAR MENTOK ======== */
+div[data-testid="stElementContainer"]:has(style):not(:has(.topnav)),
+div.element-container:has(style):not(:has(.topnav)){display:none!important}
+.topnav{top:28px}
+.topnav .wrap{width:calc(100% - 48px)}
+@media(max-width:900px){
+.topnav{top:14px}
+.topnav .wrap{width:calc(100% - 24px)}
+}
+/* ======== RESPONSIF V3 ======== */
+.stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat>div:last-child{min-width:0}
+@media(max-width:900px){
+div[data-testid="stMainBlockContainer"]{padding-top:128px!important;padding-left:1rem!important;padding-right:1rem!important}
+.wrap{padding:0 1rem}
+.topnav .wrap{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px;border-radius:22px}
+.topnav .logo{font-size:1.3rem;padding-left:6px}.topnav .logo svg{width:28px}
+.navcta{padding:9px 16px;font-size:.85rem}
+.links{grid-column:1/-1;order:3;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;width:100%;overflow:visible}
+.links a,.links a.on{text-align:center;padding:9px 2px;font-size:.85rem}
+.hero,.phead{margin-top:-128px}.hero{padding-top:156px}.phead{padding-top:156px}
+.stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.stat b{white-space:normal}.stat span{display:block;line-height:1.35}
+}
+@media(min-width:601px) and (max-width:900px){
+.grid3,.grid2,.steps,.g2m{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.steps>:last-child{grid-column:1/-1}
+.herocta .btn{flex:1 1 0}
+}
+@media(max-width:480px){
+.stat{flex-direction:column;text-align:center;gap:8px}
+.hero h1{font-size:2.4rem}
+.pills{gap:8px;margin:22px 0}.pill{font-size:.78rem;padding:8px 12px}
+.tile{height:136px;box-sizing:border-box;padding-top:30px}.tile.ill svg{width:56px}.tile .pc{transform-box:view-box}
+.collage{gap:8px}
+}
+/* ======== ANIMASI SCROLL (diaktifkan oleh skrip) ======== */
+.st-key-fx{position:absolute!important;width:0!important;height:0!important;overflow:hidden}
+html.gl-js :is(.cond,.feat,.step,.mcard,.stat,.mt,details.faq,details.dd,.maker,.maker .mph img,.cta,.card,.sec>h2,.sec>.kick,.sec>p.lead,.tw,.bestline){animation:none}
+html.gl-js .gl-rv{opacity:0;translate:0 56px;scale:.94}
+html.gl-js .gl-rv.gl-l{translate:-60px 0}html.gl-js .gl-rv.gl-r{translate:60px 0}
+html.gl-js .gl-rv.gl-z{translate:0 30px;scale:.85}
+html.gl-js .gl-rv.gl-in{opacity:1;translate:0 0;scale:1;transition:opacity .8s var(--ease),translate .9s var(--ease),scale .9s var(--ease);transition-delay:var(--gl-d,0s)}
+#gl-bar{position:fixed;left:0;top:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#3569FF,#22D3EE,#C9A961);z-index:1000000;pointer-events:none}
+@media(max-width:900px){html.gl-js .gl-rv.gl-l,html.gl-js .gl-rv.gl-r{translate:0 44px}}
 </style>
 """
 st.markdown(CSS, unsafe_allow_html=True)
+
+# ------------------------------------------------------------------ animasi saat scroll
+ANIM_JS = r'''
+(function(){
+  if (window.__gl) return; window.__gl = true;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  var d = document, root = d.documentElement;
+  root.classList.add('gl-js');
+  var bar = d.createElement('div'); bar.id = 'gl-bar'; d.body.appendChild(bar);
+  var SEL = '.sec>.kick,.sec>h2,.sec>p.lead,.cond,.feat,.step,.mcard,.stat,.mt,details.faq,details.dd,.maker,.cta,.card,.tw,.bestline,.seeall,.fg>div';
+
+  function count(el){
+    var b = el.querySelector('b'); if (!b || !/^\d+$/.test(b.textContent)) return;
+    var end = +b.textContent, t0 = null;
+    requestAnimationFrame(function f(t){
+      if (t0 === null) t0 = t;
+      var k = Math.min(1, (t - t0) / 1200);
+      b.textContent = Math.round(end * k);
+      if (k < 1) requestAnimationFrame(f);
+    });
+  }
+  var io = new IntersectionObserver(function(list){
+    list.forEach(function(e){
+      if (!e.isIntersecting) return;
+      var el = e.target; io.unobserve(el); el.classList.add('gl-in');
+      if (el.classList.contains('stat')) count(el);
+      var wait = 1100 + parseFloat(el.style.getPropertyValue('--gl-d') || 0) * 1000;
+      setTimeout(function(){ el.classList.remove('gl-rv','gl-in','gl-l','gl-r','gl-z'); el.style.removeProperty('--gl-d'); }, wait);
+    });
+  }, {threshold: 0.08, rootMargin: '0px 0px -6% 0px'});
+
+  function scan(){
+    d.querySelectorAll(SEL).forEach(function(el){
+      if (el.dataset.gl) return; el.dataset.gl = '1';
+      var i = Array.prototype.indexOf.call(el.parentNode.children, el);
+      el.classList.add('gl-rv');
+      if (el.matches('.mcard')) el.classList.add(i % 2 ? 'gl-r' : 'gl-l');
+      if (el.matches('.maker,.cta,.stat')) el.classList.add('gl-z');
+      if (el.matches('.cond,.feat,.step,.stat,.mt,.fg>div')) el.style.setProperty('--gl-d', (i % 4) * 0.12 + 's');
+      io.observe(el);
+    });
+  }
+
+  var busy = false;
+  function onScroll(){
+    if (busy) return; busy = true;
+    requestAnimationFrame(function(){
+      busy = false;
+      var m = d.querySelector('[data-testid="stMain"]'); if (!m) return;
+      var y = m.scrollTop, max = m.scrollHeight - m.clientHeight;
+      bar.style.transform = 'scaleX(' + (max > 0 ? y / max : 0) + ')';
+      var c = d.querySelector('.collage');
+      if (c) c.style.translate = innerWidth > 900 && y < 900 ? '0 ' + (y * 0.12) + 'px' : '';
+    });
+  }
+  d.addEventListener('scroll', onScroll, true);
+  new MutationObserver(scan).observe(d.body, {childList: true, subtree: true});
+  scan(); onScroll();
+})();
+'''
+
+
+def animate():
+    loader = ("<script>const d=window.parent.document;if(!d.getElementById('gl-anim')){const s=d.createElement('script');"
+              "s.id='gl-anim';s.textContent=" + json.dumps(ANIM_JS) + ";d.body.appendChild(s);}</script>")
+    with st.container(key="fx"):
+        components.html(loader, height=0)
+
 
 # ------------------------------------------------------------------ routing + navbar
 ROUTES = {"beranda": "Beranda", "periksa": "Periksa", "penyakit": "Penyakit", "tentang": "Tentang"}
@@ -1005,3 +1118,4 @@ def page_about():
 
 # footer dan tombol kamera tampil di SEMUA halaman (termasuk saat halaman berhenti lebih awal)
 st.markdown(footer(), unsafe_allow_html=True)
+animate()
