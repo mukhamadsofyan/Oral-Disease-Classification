@@ -1118,4 +1118,4 @@ def page_about():
 
 # footer dan tombol kamera tampil di SEMUA halaman (termasuk saat halaman berhenti lebih awal)
 st.markdown(footer(), unsafe_allow_html=True)
-animate()
+animate() 
