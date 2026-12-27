@@ -520,7 +520,7 @@ Aplikasi terbuka di `http://localhost:8501`. Model dicari berurutan di folder ya
 - **Keragaman pasien tidak diketahui.** Dataset tidak menyertakan informasi usia, etnis, atau tipe kulit, sehingga performa pada kelompok tertentu tidak dapat dinilai.
 - **Privasi.** Aplikasi tidak menyimpan foto pengguna.
 
-## Pembuat
+## Pembuat 
 
 **Mukhamad Sofyan**
 NIM 202310370311135 · Universitas Muhammadiyah Malang
