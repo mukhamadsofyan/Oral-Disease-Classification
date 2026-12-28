@@ -222,46 +222,42 @@ def lis(items) -> str: return "".join(f"<li>{esc(i)}</li>" for i in items)
 
 # ------------------------------------------------------------------ foto contoh dari dataset (opsional, bila folder data ada)
 HF_DATASET = "SoftMottionn/Gigilens"
-KUNCI = {"calculus": "calculus", "caries": "caries", "gingivitis": "gingivitis",
-         "hypodontia": "hypodontia", "ulcer": "mouth_ulcer",
-         "discoloration": "tooth_discoloration"}
+HF_FOLDERS = {"calculus": "Calculus", "caries": "Data caries", "gingivitis": "Gingivitis",
+              "hypodontia": "hypodontia", "mouth_ulcer": "Mouth Ulcer",
+              "tooth_discoloration": "Tooth Discoloration"}
 
 
 def hf_photos() -> dict:
-    """Ambil satu foto per kelas dari dataset publik Hugging Face."""
+    """Ambil satu foto per folder kelas dari dataset publik Hugging Face."""
     import urllib.parse, urllib.request
 
-    def get(url):
-        with urllib.request.urlopen(url, timeout=20) as r:
-            return r.read()
-
-    def page(offset):
-        q = urllib.parse.urlencode(dict(dataset=HF_DATASET, config="default",
-                                        split="train", offset=offset, length=100))
-        return json.loads(get(f"https://datasets-server.huggingface.co/rows?{q}"))
-
     out = {}
-    try:
-        first = page(0)
-        total = first["num_rows_total"]
-        label_names = next((f["type"].get("names") for f in first["features"]
-                            if f["name"] == "label"), None)
-        for off in range(0, total, max(100, total // 30)):
-            for item in (first if off == 0 else page(off))["rows"]:
-                row = item["row"]
-                lab = row.get("label")
-                if label_names and isinstance(lab, int) and lab >= 0:
-                    lab = label_names[lab]
-                k = next((v for s, v in KUNCI.items() if s in str(lab).lower()), None)
-                if k and k not in out:
-                    im = Image.open(io.BytesIO(get(row["image"]["src"]))).convert("RGB")
-                    im.thumbnail((520, 520))
-                    b = io.BytesIO(); im.save(b, "JPEG", quality=84)
-                    out[k] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
-            if len(out) == len(KUNCI):
-                break
-    except Exception as e:
-        print("[GigiLens] gagal mengambil foto dari Hugging Face:", e)
+    for key, folder in HF_FOLDERS.items():
+        try:
+            url = (f"https://huggingface.co/api/datasets/{HF_DATASET}/tree/main/"
+                   f"{urllib.parse.quote(folder)}?recursive=true")
+            path = None
+            for _ in range(10):                                  # daftar file dibagi per halaman
+                with urllib.request.urlopen(url, timeout=20) as r:
+                    items, link = json.loads(r.read()), r.headers.get("Link", "")
+                path = next((i["path"] for i in items
+                             if i["type"] == "file"
+                             and i["path"].lower().endswith((".jpg", ".jpeg", ".png", ".webp"))
+                             and not any(x in i["path"].lower() for x in ("augment", "yolo"))), None)
+                if path or 'rel="next"' not in link:
+                    break
+                url = link.split(">")[0].lstrip("<")
+            if not path:
+                print("[GigiLens] tidak ada foto di folder:", folder)
+                continue
+            src = f"https://huggingface.co/datasets/{HF_DATASET}/resolve/main/{urllib.parse.quote(path)}"
+            with urllib.request.urlopen(src, timeout=20) as r:
+                im = Image.open(io.BytesIO(r.read())).convert("RGB")
+            im.thumbnail((520, 520))
+            b = io.BytesIO(); im.save(b, "JPEG", quality=84)
+            out[key] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+        except Exception as e:
+            print(f"[GigiLens] gagal mengambil {folder} dari Hugging Face:", e)
     return out
 
 
