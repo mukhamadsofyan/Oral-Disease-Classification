@@ -221,7 +221,51 @@ def lis(items) -> str: return "".join(f"<li>{esc(i)}</li>" for i in items)
 
 
 # ------------------------------------------------------------------ foto contoh dari dataset (opsional, bila folder data ada)
-@st.cache_data(show_spinner=False)
+HF_DATASET = "SoftMottionn/Gigilens"
+KUNCI = {"calculus": "calculus", "caries": "caries", "gingivitis": "gingivitis",
+         "hypodontia": "hypodontia", "ulcer": "mouth_ulcer",
+         "discoloration": "tooth_discoloration"}
+
+
+def hf_photos() -> dict:
+    """Ambil satu foto per kelas dari dataset publik Hugging Face."""
+    import urllib.parse, urllib.request
+
+    def get(url):
+        with urllib.request.urlopen(url, timeout=20) as r:
+            return r.read()
+
+    def page(offset):
+        q = urllib.parse.urlencode(dict(dataset=HF_DATASET, config="default",
+                                        split="train", offset=offset, length=100))
+        return json.loads(get(f"https://datasets-server.huggingface.co/rows?{q}"))
+
+    out = {}
+    try:
+        first = page(0)
+        total = first["num_rows_total"]
+        label_names = next((f["type"].get("names") for f in first["features"]
+                            if f["name"] == "label"), None)
+        for off in range(0, total, max(100, total // 30)):
+            for item in (first if off == 0 else page(off))["rows"]:
+                row = item["row"]
+                lab = row.get("label")
+                if label_names and isinstance(lab, int) and lab >= 0:
+                    lab = label_names[lab]
+                k = next((v for s, v in KUNCI.items() if s in str(lab).lower()), None)
+                if k and k not in out:
+                    im = Image.open(io.BytesIO(get(row["image"]["src"]))).convert("RGB")
+                    im.thumbnail((520, 520))
+                    b = io.BytesIO(); im.save(b, "JPEG", quality=84)
+                    out[k] = "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+            if len(out) == len(KUNCI):
+                break
+    except Exception as e:
+        print("[GigiLens] gagal mengambil foto dari Hugging Face:", e)
+    return out
+
+
+@st.cache_data(show_spinner=False, ttl=3600)
 def sample_photos() -> dict:
     out = {}
     sdir = HERE / "assets" / "samples"                      # foto contoh yang ikut di repo (dibuat make_samples.py)
@@ -236,6 +280,9 @@ def sample_photos() -> dict:
                     pass
         if len(out) >= 4:
             return out
+    gabung = {**hf_photos(), **out}
+    if gabung:
+        return {k: gabung[k] for k in KB if k in gabung}
     for p in [os.environ.get("DATA_DIR", ""), HERE.parent / "data", HERE / "data"]:
         root = Path(p) if p else None
         if not root or not root.is_dir():
@@ -1118,4 +1165,4 @@ def page_about():
 
 # footer dan tombol kamera tampil di SEMUA halaman (termasuk saat halaman berhenti lebih awal)
 st.markdown(footer(), unsafe_allow_html=True)
-animate() 
+animate()
