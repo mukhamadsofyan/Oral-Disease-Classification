@@ -1073,13 +1073,24 @@ def page_check():
         st.write("")
         t1, t2, t3 = st.tabs(["Probabilitas", "Saran perawatan", "Laporan"])
         with t1:
-            for col, (a_name, r_) in zip(st.columns(len(allres), gap="large"), allres.items()):
-                tag = ' <span class="badge" style="--c:#2F6BFF;font-size:.68rem;padding:3px 10px;margin-left:6px">utama</span>' if a_name == main_arch else ""
-                col.markdown(f'<div class="card"><h4>Semua kelas · {esc(a_name)}{tag}</h4><br>{bars(r_["names"], r_["probs"])}</div>', unsafe_allow_html=True)
-            st.write("")
-            c2 = st.container()
-            rows = "".join(f'<tr><td>{esc(r["arch"])}</td><td>{esc(kb(r["names"][int(r["probs"].argmax())])["name"])}</td><td>{r["probs"].max() * 100:.1f}%</td><td>{r["ms"]:.0f} ms</td></tr>' for r in res.values())
-            c2.markdown(f'<div class="card" style="height:auto"><h4>Dua model, satu foto</h4><br><table class="cmp"><tr><th>Model</th><th>Prediksi</th><th>Yakin</th><th>Waktu</th></tr>{rows}</table></div>', unsafe_allow_html=True)
+            label = main_arch + (" · terbaik" if main_arch == best_arch(archs) else "")
+            c1, c2 = st.columns([1.2, 1], gap="large")
+            c1.markdown(f'<div class="card" style="height:auto"><h4>Semua kelas · {esc(label)}</h4><br>{bars(names, probs)}</div>',
+                        unsafe_allow_html=True)
+            kedua = int(np.argsort(-probs)[1])
+            selisih = (probs[top] - probs[kedua]) * 100
+            rows = "".join(
+                f'<tr><td>{esc(r["arch"])}</td><td>{esc(kb(r["names"][int(r["probs"].argmax())])["name"])}</td>'
+                f'<td>{r["probs"].max() * 100:.1f}%</td></tr>' for r in allres.values())
+            c2.markdown(
+                f'<div class="card" style="height:auto"><h4>Ringkasan</h4>'
+                f'<p>Tebakan teratas <b>{esc(kb(names[top])["name"])}</b> ({conf * 100:.1f}%). '
+                f'Urutan kedua {esc(kb(names[kedua])["name"])} ({probs[kedua] * 100:.1f}%), '
+                f'selisih {selisih:.1f} poin.</p>'
+                f'<div class="doc">{"Keyakinan memenuhi batas 60%." if sure else "Keyakinan di bawah 60%, jadi hasil dianggap belum yakin."}</div>'
+                f'<br><h4>Perbandingan model</h4>'
+                f'<table class="cmp"><tr><th>Model</th><th>Prediksi</th><th>Yakin</th></tr>{rows}</table></div>',
+                unsafe_allow_html=True)
         with t2:
             if not sure:
                 st.info("Karena model belum yakin, tidak ada saran khusus. Periksakan ke dokter gigi bila ada keluhan.")
@@ -1110,7 +1121,7 @@ def results_html(cmp_: pd.DataFrame, eff: pd.DataFrame | None) -> str:
                                 ("roc_auc_ovr_macro", "ROC-AUC"), ("kappa", "Kappa")] if k in cmp_.columns]
     base = [i for i in cmp_.index if i != "Ensemble"] or list(cmp_.index)
     key = "f1_macro" if "f1_macro" in cmp_.columns else cols[0][0]
-    best = max(base, key=lambda i: cmp_.loc[i, key])
+    best = max(cmp_.index, key=lambda i: cmp_.loc[i, key])      # Ensemble ikut dinilai
     cards = "".join(f'<div class="mt"><span>{n}</span><b>{cmp_.loc[best, k] * 100:.1f}%</b></div>' if k == "accuracy" else
                     f'<div class="mt"><span>{n}</span><b>{cmp_.loc[best, k]:.3f}</b></div>' for k, n in cols if k in ("accuracy", "f1_macro", "roc_auc_ovr_macro", "kappa"))
     top = {k: cmp_[k].idxmax() for k, _ in cols}
@@ -1148,8 +1159,8 @@ def page_about():
             eff_ = pd.read_csv(TABLE_DIR / "efisiensi_model.csv", index_col=0) if (TABLE_DIR / "efisiensi_model.csv").exists() else None
             st.markdown(results_html(cmp_, eff_), unsafe_allow_html=True)
             shown = True
-            for f in ["10_perbandingan_model.png", "06_confusion_MobileNetV2.png"]:
-                p = TABLE_DIR.parent / "figures" / f
+            fig_dir = TABLE_DIR.parent / "figures"
+            for p in [fig_dir / "10_perbandingan_model.png", *sorted(fig_dir.glob("*confusion*.png"))]:
                 if p.exists():
                     st.image(str(p), **FULL)
         if not shown:
