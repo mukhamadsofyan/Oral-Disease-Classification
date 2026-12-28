@@ -53,8 +53,6 @@ Semua angka diukur pada **367 foto uji** yang tidak pernah dipakai saat training
 
 ## Project Description
 
-> *Latar belakang dan tujuan pengembangan.*
-
 Penyakit gigi dan mulut umumnya terlihat jelas pada foto dari dalam mulut: bercak gelap pada gigi, gusi yang merah dan bengkak, atau luka pada jaringan lunak. Namun banyak orang tidak tahu apakah keluhannya perlu segera diperiksa. Proyek ini mencoba menjawab pertanyaan sederhana: **apakah foto ponsel dari dalam mulut cukup untuk memberi perkiraan awal yang berguna, dan bagian foto mana yang dipakai model untuk memutuskan?**
 
 Tujuan teknis:
